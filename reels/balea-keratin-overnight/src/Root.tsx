@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { ProductReel } from "./ProductReel";
 import { ProductReelV2 } from "./ProductReelV2";
+import { ShowcaseReel, SHOWCASE_DURATION } from "./ShowcaseReel";
 import { FPS, totalFrames } from "./timeline";
 
 const HOOK_LABELS = ["A", "B", "C"];
@@ -34,5 +35,7 @@ export const RemotionRoot: React.FC = () => (
         defaultProps={{ hookIndex, bgm: true, showSafeZones: false }}
       />
     ))}
+    {/* Showcase: فيديو واحد بأفكار حركة وصوت جديدة، والقطعات على الـ beat */}
+    <Composition id="Showcase" component={ShowcaseReel} durationInFrames={SHOWCASE_DURATION} fps={FPS} width={1080} height={1920} />
   </>
 );
