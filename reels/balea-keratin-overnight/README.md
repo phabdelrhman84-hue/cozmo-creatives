@@ -11,7 +11,12 @@
 - `src/reelData.ts`: النصوص والهوكس
 - `scripts/segments.json`: سكريبت الفويس أوفر (صوت مصري ar-EG-SalmaNeural)
 - `public/fonts/`: خط Cairo محفوظ جوه المشروع، فالـ render مش محتاج نت
-- `renders/`: نسخة v1، بموسيقى ومؤثرات ومن غير فويس
+- `renders/`: فيديوهات v1 وv2، بموسيقى ومؤثرات ومن غير فويس
+
+## النسختين
+
+- **v1** (`ProductReel-HookA/B/C`): المنتج في النص وكروت نص ثابتة
+- **v2** (`ProductReelV2-HookA/B/C`): هوك بصري (شعر على المخدة بالليل) وكلام كبير بيظهر كلمة كلمة، وبعده منتج أكبر وترجمة متزامنة مع الفويس (`src/captions.ts`)، وفي مشهد طريقة الاستخدام نقط الفلويد بتنزل على أطراف الشعر
 
 ## إضافة الفويس أوفر (على جهازك)
 
@@ -23,6 +28,7 @@ node scripts/build-timings.mjs   # محتاج ffmpeg
 npx remotion render ProductReel-HookA out/Balea-Keratin-HookA.mp4
 npx remotion render ProductReel-HookB out/Balea-Keratin-HookB.mp4
 npx remotion render ProductReel-HookC out/Balea-Keratin-HookC.mp4
+npx remotion render ProductReelV2-HookA out/Balea-Keratin-v2-HookA.mp4   # وكده لـ B وC
 ```
 
 الموسيقى والمؤثرات من Mixkit (رخصة مجانية للاستخدام التجاري).

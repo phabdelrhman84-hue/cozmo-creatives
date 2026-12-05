@@ -16,7 +16,7 @@ import { reelData, SceneItem } from "./reelData";
 import { buildTimeline, TimelineItem } from "./timeline";
 
 // الخط محفوظ جوه المشروع (public/fonts) عشان الـ render يشتغل من غير نت
-const fontFamily = "Cairo";
+export const fontFamily = "Cairo";
 for (const weight of ["600", "700", "800"]) {
   for (const subset of ["arabic", "latin"]) {
     loadFont({ family: fontFamily, url: staticFile(`fonts/cairo-${subset}-${weight}-normal.woff2`), weight });
@@ -25,8 +25,8 @@ for (const weight of ["600", "700", "800"]) {
 
 // مسافات الأمان حسب البريف
 export const SAFE = { top: 220, bottom: 320, right: 150, left: 60 };
-const ACCENT = reelData.accentColor;
-const PRODUCT_RED = "#C9577E"; // وردي Balea
+export const ACCENT = reelData.accentColor;
+export const PRODUCT_RED = "#C9577E"; // وردي Balea
 
 export type ProductReelProps = {
   hookIndex: number;
@@ -36,7 +36,7 @@ export type ProductReelProps = {
 
 // الأرقام والكلام الإنجليزي جوه جملة عربية بيتلخبط ترتيبهم (bidi)
 const LTR_RUN = /([A-Za-z0-9][A-Za-z0-9%.\-]*(?:\s*\+\s*[A-Za-z0-9][A-Za-z0-9%.\-]*|\s+[A-Za-z0-9][A-Za-z0-9%.\-]*)*)/g;
-const MixedText: React.FC<{ text: string }> = ({ text }) => (
+export const MixedText: React.FC<{ text: string }> = ({ text }) => (
   <>
     {text.split(LTR_RUN).map((part, i) =>
       i % 2 === 1 ? (
@@ -199,10 +199,10 @@ const SceneCard: React.FC<{ scene: SceneItem; durationInFrames: number }> = ({
 };
 
 // ---------- عناصر المشاهد فوق منطقة المنتج ----------
-const pop = (frame: number, fps: number, delay: number) =>
+export const pop = (frame: number, fps: number, delay: number) =>
   spring({ frame: frame - delay, fps, config: { damping: 11, stiffness: 160 } });
 
-const fadeOut = (frame: number, dur: number) =>
+export const fadeOut = (frame: number, dur: number) =>
   interpolate(frame, [dur - 8, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
 const IngredientCard: React.FC<{ label: string; sub: string; delay: number; dur: number }> = ({
@@ -409,7 +409,7 @@ const CtaButton: React.FC = () => {
   );
 };
 
-const SceneOverlay: React.FC<{ scene: SceneItem; dur: number }> = ({ scene, dur }) => {
+export const SceneOverlay: React.FC<{ scene: SceneItem; dur: number }> = ({ scene, dur }) => {
   switch (scene.id) {
     case "ingredient":
       return (
@@ -439,7 +439,7 @@ const SceneOverlay: React.FC<{ scene: SceneItem; dur: number }> = ({ scene, dur 
 
 // ---------- الصوت: فويس + مؤثرات + موسيقى ----------
 type Sfx = { at: number; file: string; volume: number };
-const sfxFor = (t: TimelineItem, i: number): Sfx[] => {
+export const sfxFor = (t: TimelineItem, i: number): Sfx[] => {
   const s = t.scene;
   const d = t.durationInFrames;
   const list: Sfx[] = [];
