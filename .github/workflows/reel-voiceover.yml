@@ -59,15 +59,13 @@ jobs:
           pip install edge-tts
 
       - name: Generate voice-over
-        working-directory: ${{ env.DIR }}
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
-          python scripts/make_vo.py scripts/segments.json public/vo
-          # قص السكتات (أول وآخر كل جملة، والوقفات الطويلة جوه الجملة) + تسريع بسيط 8%
-          for f in public/vo/*.mp3; do
-            ffmpeg -v error -y -i "$f" -af "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.03,silenceremove=stop_periods=-1:stop_duration=0.22:stop_threshold=-45dB:stop_silence=0.18,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,atempo=1.08" "${f%.mp3}.tmp.mp3"
-            mv "${f%.mp3}.tmp.mp3" "$f"
-          done
-          node scripts/build-timings.mjs
+          # ElevenLabs لو segments.json فيه voice_id والـ secret موجود، وإلا edge-tts
+          # والسكريبت كمان بيقص السكتات من الصوت
+          python tools/make_vo.py "$DIR/scripts/segments.json" "$DIR/public/vo"
+          cd "$DIR" && node scripts/build-timings.mjs
 
       - name: Render
         working-directory: ${{ env.DIR }}
