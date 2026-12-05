@@ -1,34 +1,34 @@
 {
   "hook-a": {
-    "duration": 6.528,
+    "duration": 5.153,
     "file": "vo/hook-a.mp3"
   },
   "hook-b": {
-    "duration": 6.576,
+    "duration": 5.182,
     "file": "vo/hook-b.mp3"
   },
   "hook-c": {
-    "duration": 6.72,
+    "duration": 5.324,
     "file": "vo/hook-c.mp3"
   },
   "ingredient": {
-    "duration": 10.44,
+    "duration": 8.628,
     "file": "vo/ingredient.mp3"
   },
   "benefit": {
-    "duration": 7.728,
+    "duration": 6.208,
     "file": "vo/benefit.mp3"
   },
   "how-to-use": {
-    "duration": 7.368,
+    "duration": 5.91,
     "file": "vo/how-to-use.mp3"
   },
   "trust": {
-    "duration": 6.96,
+    "duration": 5.431,
     "file": "vo/trust.mp3"
   },
   "cta": {
-    "duration": 7.296,
+    "duration": 5.288,
     "file": "vo/cta.mp3"
   }
 }
