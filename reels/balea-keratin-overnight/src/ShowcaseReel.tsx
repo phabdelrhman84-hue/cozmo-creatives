@@ -15,6 +15,7 @@ import {
 import { reelData } from "./reelData";
 import { HairScene } from "./HairScene";
 import { fontFamily, MixedText } from "./ProductReel";
+import sfxKit from "./sfxKit.json";
 
 // ===================================================================
 // Showcase: فيديو واحد فيه أفكار حركة وصوت جديدة
@@ -23,7 +24,7 @@ import { fontFamily, MixedText } from "./ProductReel";
 // - مشهد ماكرو لشعرة (القشور المفتوحة بتتقفل بالكيراتين والببتيدات)
 // - المنتج بحركة 3D + zoom على الليبل
 // - ساعة الليل من 11 بالليل لـ 7 الصبح
-// - مؤثرات صوت جديدة متولّدة (public/audio/gen)
+// - مؤثرات صوت SoundKit (CC0) متزامنة على لحظة الضربة (public/audio/kit)
 // ===================================================================
 
 const FPS = 30;
@@ -585,38 +586,48 @@ const CtaScene: React.FC<{ dur: number }> = ({ dur }) => {
 };
 
 // ---------------- الصوت ----------------
+// مؤثرات SoundKit (CC0) من assets/sfx في جذر الريبو، متنسخة في public/audio/kit
+// syncMs = لحظة الضربة جوه الملف، فبنبدأ الصوت بدري بيها عشان الضربة تقع على الفريم المطلوب
 type Cue = { at: number; file: string; volume: number };
-const g = (f: string) => `audio/gen/${f}`;
+const kitMeta = sfxKit as Record<string, { syncMs: number | null }>;
+const k = (name: string, at: number, volume: number): Cue => ({
+  at: at - Math.round(((kitMeta[name]?.syncMs ?? 0) * FPS) / 1000),
+  file: `audio/kit/${name}.mp3`,
+  volume,
+});
+const MACRO_SEAL = B(6) + Math.round((B(18) - B(6)) * 0.45);
 const CUES: Cue[] = [
-  // الهوك: كل كلمة على beat + riser + boom في الانتقال
-  ...[0, 1, 2, 4, 5].map((n) => ({ at: B(n), file: g("tick.mp3"), volume: 0.5 })),
-  { at: B(3), file: g("stamp.mp3"), volume: 0.7 },
-  { at: B(3), file: g("riser.mp3"), volume: 0.35 },
-  { at: B(6), file: g("boom.mp3"), volume: 0.8 },
+  // الهوك: ضربة مع كل كلمة، وriser بيوصل للانتقال، وsub drop في الانتقال
+  ...[0, 1, 2, 4, 5].map((n) => k("punch-swish", B(n), 0.55)),
+  k("deep-bass-thump", B(3), 0.8),
+  k("reverse-impact-riser", B(6), 0.45),
+  k("cinematic-sub-drop", B(6), 0.6),
   // الماكرو
-  { at: B(6), file: g("whoosh.mp3"), volume: 0.5 },
-  ...Array.from({ length: 7 }, (_, k) => ({ at: B(6) + Math.round((B(18) - B(6)) * 0.45) + k * 4, file: g("pop.mp3"), volume: 0.35 })),
-  { at: B(6) + Math.round((B(18) - B(6)) * 0.45) + 34, file: g("shimmer.mp3"), volume: 0.45 },
-  { at: B(18) - 45, file: g("riser.mp3"), volume: 0.3 },
+  k("air-whoosh", B(6), 0.6),
+  ...Array.from({ length: 7 }, (_, i) => k("bubble-pop-ui-tap", MACRO_SEAL + i * 4, 0.4)),
+  k("crystal-shimmer", MACRO_SEAL + 34, 0.45),
+  k("cymbal-reverse-riser", B(18), 0.35),
   // ظهور المنتج
-  { at: B(18) - 3, file: g("whoosh.mp3"), volume: 0.7 },
-  { at: B(18) + 4, file: g("boom.mp3"), volume: 0.9 },
-  { at: B(20), file: g("swipe-tone.mp3"), volume: 0.35 },
-  { at: B(23), file: g("swipe-tone.mp3"), volume: 0.3 },
+  k("whoosh-for-whip-zoom", B(18) - 4, 0.6),
+  k("explosive-impact-whoosh", B(18) + 4, 0.7),
+  k("sliding-trailer-whoosh", B(20), 0.4),
+  k("quick-air-whoosh", B(23), 0.35),
   // الساعة
-  { at: B(26), file: g("whoosh.mp3"), volume: 0.5 },
-  ...Array.from({ length: 9 }, (_, k) => ({ at: B(27 + k), file: g("tick.mp3"), volume: 0.4 })),
-  { at: B(26) + Math.round((B(36) - B(26)) * 0.55), file: g("shimmer.mp3"), volume: 0.35 },
+  k("air-whoosh", B(26), 0.5),
+  ...Array.from({ length: 9 }, (_, i) => k("tick-1", B(27 + i), 0.6)),
+  k("glassy-shimmer", B(26) + Math.round((B(36) - B(26)) * 0.55), 0.4),
   // الخطوات
-  { at: B(36), file: g("whoosh.mp3"), volume: 0.45 },
-  ...[1, 3, 5].map((n) => ({ at: B(36 + n), file: g("tap.mp3"), volume: 0.7 })),
+  k("quick-air-whoosh", B(36), 0.4),
+  ...[1, 3, 5].map((n) => k("waterdrop-ui-click", B(36 + n), 0.7)),
   // البادجات
-  { at: B(44), file: g("whoosh.mp3"), volume: 0.45 },
-  ...[1, 3, 5].map((n) => ({ at: B(44 + n), file: g("stamp.mp3"), volume: 0.75 })),
+  k("air-whoosh", B(44), 0.45),
+  ...[1, 3, 5].map((n) => k("hit-4", B(44 + n), 0.75)),
+  ...[1, 3, 5].map((n) => k("deep-bass-thump", B(44 + n), 0.35)),
+  k("punch-swish", B(45) + 8, 0.4),
   // CTA
-  { at: B(52), file: g("boom.mp3"), volume: 0.6 },
-  { at: B(55), file: g("tap.mp3"), volume: 0.9 },
-  { at: B(55) + 4, file: g("shimmer.mp3"), volume: 0.4 },
+  k("camera-shutter-click", B(52), 0.5),
+  k("mouse-click-crisp", B(55), 0.9),
+  k("uplifting-success-stinger", B(55) + 2, 0.4),
 ];
 
 export const ShowcaseReel: React.FC = () => {
@@ -641,7 +652,7 @@ export const ShowcaseReel: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: SOFT, fontFamily }}>
       {reelData.audioFile ? <Audio src={staticFile(reelData.audioFile)} volume={bgmVol} /> : null}
       {CUES.map((c, i) => (
-        <Sequence key={`cue${i}`} from={c.at} layout="none">
+        <Sequence key={`cue${i}`} from={Math.max(0, c.at)} layout="none">
           <Audio src={staticFile(c.file)} volume={c.volume} />
         </Sequence>
       ))}

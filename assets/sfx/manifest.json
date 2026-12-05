@@ -1,0 +1,162 @@
+{
+  "air-whoosh": {
+    "title": "Air Whoosh",
+    "durationMs": 757,
+    "syncMs": 71
+  },
+  "whoosh-for-whip-zoom": {
+    "title": "Whoosh For Whip Zoom",
+    "durationMs": 2131,
+    "syncMs": 0
+  },
+  "quick-air-whoosh": {
+    "title": "Quick Air Whoosh",
+    "durationMs": 2064,
+    "syncMs": 0
+  },
+  "sliding-trailer-whoosh": {
+    "title": "Sliding Trailer Whoosh",
+    "durationMs": 1627,
+    "syncMs": 406
+  },
+  "big-whoosh-swipe": {
+    "title": "Big Whoosh Swipe",
+    "durationMs": 2960,
+    "syncMs": null
+  },
+  "cinematic-sub-drop": {
+    "title": "Cinematic Sub Drop",
+    "durationMs": 6000,
+    "syncMs": 0
+  },
+  "deep-bass-thump": {
+    "title": "Deep Bass Thump",
+    "durationMs": 1578,
+    "syncMs": 0
+  },
+  "distant-bass-boom": {
+    "title": "Distant Bass Boom",
+    "durationMs": 3320,
+    "syncMs": 0
+  },
+  "explosive-impact-whoosh": {
+    "title": "Explosive Impact Whoosh",
+    "durationMs": 2561,
+    "syncMs": 44
+  },
+  "reverse-impact-riser": {
+    "title": "High Reverse Impact Riser",
+    "durationMs": 1987,
+    "syncMs": 1781
+  },
+  "cymbal-reverse-riser": {
+    "title": "Cymbal Reverse Riser FX",
+    "durationMs": 2902,
+    "syncMs": 2739
+  },
+  "airy-shimmer-riser": {
+    "title": "Airy Shimmer Riser",
+    "durationMs": 3060,
+    "syncMs": 248
+  },
+  "fast-ascend-riser": {
+    "title": "Fast Ascend Riser",
+    "durationMs": 453,
+    "syncMs": 48
+  },
+  "tick-1": {
+    "title": "Tick 1",
+    "durationMs": 22,
+    "syncMs": 5
+  },
+  "crisp-block-click": {
+    "title": "Crisp Block Click",
+    "durationMs": 758,
+    "syncMs": 0
+  },
+  "bubble-pop-ui-tap": {
+    "title": "Bubble Pop UI Tap",
+    "durationMs": 309,
+    "syncMs": 0
+  },
+  "short-pop": {
+    "title": "Pop 1",
+    "durationMs": 303,
+    "syncMs": 0
+  },
+  "cartoon-pop-up-appearance": {
+    "title": "Cartoon Pop-Up Appearance",
+    "durationMs": 1485,
+    "syncMs": 0
+  },
+  "magical-sparkle-shimmer": {
+    "title": "Magical Sparkle Shimmer",
+    "durationMs": 6462,
+    "syncMs": 667
+  },
+  "crystal-shimmer": {
+    "title": "Crystal Shimmer",
+    "durationMs": 3982,
+    "syncMs": 15
+  },
+  "sparkle-shimmer": {
+    "title": "Sparkle Shimmer",
+    "durationMs": 2769,
+    "syncMs": 0
+  },
+  "glassy-shimmer": {
+    "title": "Glassy Shimmer",
+    "durationMs": 1954,
+    "syncMs": 0
+  },
+  "soft-ui-tap": {
+    "title": "Soft UI Tap",
+    "durationMs": 415,
+    "syncMs": 0
+  },
+  "mouse-click-crisp": {
+    "title": "Mouse Click Crisp",
+    "durationMs": 304,
+    "syncMs": 0
+  },
+  "waterdrop-ui-click": {
+    "title": "Waterdrop UI Click",
+    "durationMs": 581,
+    "syncMs": 0
+  },
+  "drop-1": {
+    "title": "Drop 1",
+    "durationMs": 109,
+    "syncMs": 5
+  },
+  "uplifting-success-stinger": {
+    "title": "Uplifting Success Stinger",
+    "durationMs": 3297,
+    "syncMs": 0
+  },
+  "glockenspiel-success-chime": {
+    "title": "Glockenspiel Success Chime",
+    "durationMs": 2534,
+    "syncMs": 0
+  },
+  "hit-4": {
+    "title": "Hit 4",
+    "durationMs": 497,
+    "syncMs": 0
+  },
+  "punch-swish": {
+    "title": "Crisp Punch Swish",
+    "durationMs": 268,
+    "syncMs": 0
+  },
+  "finger-snap": {
+    "title": "Clean Finger Snap",
+    "durationMs": 318,
+    "syncMs": 0
+  },
+  "camera-shutter-click": {
+    "title": "Camera Shutter Click",
+    "durationMs": 6222,
+    "syncMs": 201
+  }
+}
