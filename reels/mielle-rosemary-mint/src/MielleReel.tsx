@@ -474,35 +474,48 @@ const k = (name: string, at: number, volume: number): Cue => ({
   file: `audio/kit/${name}.mp3`,
   volume,
 });
+// كل صوت مربوط بلحظة الحركة نفسها (لحظة نزول الكلمة، نص الـ whip، نص الـ zoom...)
+// مش ببداية الـ beat، و syncMs في sfxKit.json متقاسة من الملف (ذروة الصوت)
+const S = (n: number) => B(n); // بداية المشهد
+// أوقات التكات أثناء نزول العداد: على قد ما الرقم بيتغير (easeOutCubic بيبطّأ في الآخر)
+const COUNT_FROM = B(21) + 4;
+const COUNT_TO = B(23);
+const countTicks = [0.25, 0.45, 0.62, 0.76, 0.87, 0.95].map((v) =>
+  Math.round(COUNT_FROM + (1 - Math.cbrt(1 - v)) * (COUNT_TO - COUNT_FROM))
+);
 const CUES: Cue[] = [
-  // الهوك
-  ...[0, 1, 2, 3].map((n) => k("punch-swish", B(n), 0.55)),
-  k("deep-bass-thump", B(4), 0.85),
-  k("reverse-impact-riser", B(5), 0.4),
-  // المنتج
-  k("whoosh-for-whip-zoom", B(5) - 4, 0.6),
-  k("explosive-impact-whoosh", B(5) + 3, 0.7),
-  k("sliding-trailer-whoosh", B(6.5), 0.4),
-  k("quick-air-whoosh", B(8.5), 0.35),
-  // التركيبة
-  k("air-whoosh", B(10), 0.55),
-  ...[1, 2, 3].map((n) => k("hit-4", B(10 + n), 0.7)),
-  ...[1, 2, 3].map((n) => k("bubble-pop-ui-tap", B(10 + n) + 2, 0.35)),
-  // الفوايد
-  k("big-whoosh-swipe", B(15), 0.45),
-  ...[1, 2, 3].map((n) => k("finger-snap", B(15 + n), 0.6)),
-  k("sparkle-shimmer", B(18) + 4, 0.35),
-  // السعر
-  k("quick-air-whoosh", B(20), 0.45),
-  k("punch-swish", B(21), 0.5),
-  ...Array.from({ length: 6 }, (_, i) => k("tick-1", B(21) + 6 + i * 4, 0.45)),
-  k("cinematic-sub-drop", B(23), 0.6),
-  k("deep-bass-thump", B(23), 0.6),
-  k("glockenspiel-success-chime", B(24), 0.4),
-  // CTA
-  k("camera-shutter-click", B(25), 0.5),
+  // 1) الهوك: الضربة لحظة ما الكلمة تنزل (حوالي 3 فريمات بعد ظهورها)
+  ...[0, 1, 2, 3].map((n) => k("punch-swish", B(n) + 3, 0.55)),
+  k("deep-bass-thump", B(4) + 2, 0.85),
+  k("reverse-impact-riser", S(5), 0.35),
+  // 2) المنتج: whoosh في نص الـ whip، وضربة لحظة ما المنتج يستقر، وswish مع كل zoom
+  k("air-whoosh", S(5) + 3, 0.7),
+  k("deep-bass-thump", S(5) + 12, 0.75),
+  k("sliding-trailer-whoosh", B(6.5) + 5, 0.4),
+  k("quick-air-whoosh", B(8.5) + 5, 0.45),
+  k("short-pop", B(8.6) + 6, 0.35),
+  // 3) التركيبة: whoosh مع قفلة الـ iris، وخبطة لحظة ما كل كارت ينزل
+  k("air-whoosh", S(10) + 9, 0.55),
+  ...[1, 2, 3].map((n) => k("hit-4", B(10 + n) + 2, 0.7)),
+  ...[1, 2, 3].map((n) => k("bubble-pop-ui-tap", B(10 + n) + 2, 0.3)),
+  // 4) الفوايد: whoosh مع المسحة، وsnap لحظة ما كل سطر يوصل
+  k("big-whoosh-swipe", S(15) + 3, 0.4),
+  ...[1, 2, 3].map((n) => k("finger-snap", B(15 + n) + 4, 0.6)),
+  k("sparkle-shimmer", B(18) + 8, 0.3),
+  // 5) السعر: الشطب، وتكات العداد، وboom لحظة النزول، وchime للبادج
+  k("quick-air-whoosh", S(20) + 3, 0.45),
+  k("punch-swish", B(21) + 4, 0.5),
+  ...countTicks.map((f) => k("tick-1", f, 0.5)),
+  k("deep-bass-thump", COUNT_TO + 1, 0.8),
+  k("distant-bass-boom", COUNT_TO + 1, 0.45),
+  k("glockenspiel-success-chime", B(24) + 3, 0.35),
+  // 6) CTA: الفلاش، ودخول المنتج، والإيد، والضغطة
+  k("punch-swish", S(25) + 2, 0.45),
+  k("air-whoosh", S(25) + 2, 0.4),
+  k("deep-bass-thump", S(25) + 12, 0.4),
+  k("quick-air-whoosh", B(27.5) - 9, 0.35),
   k("mouse-click-crisp", B(27.5), 0.9),
-  k("uplifting-success-stinger", B(27.5) + 2, 0.4),
+  k("uplifting-success-stinger", B(27.5) + 2, 0.35),
 ];
 
 export const MielleReel: React.FC = () => {

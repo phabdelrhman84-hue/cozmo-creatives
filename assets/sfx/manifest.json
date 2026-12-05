@@ -2,161 +2,225 @@
   "air-whoosh": {
     "title": "Air Whoosh",
     "durationMs": 757,
-    "syncMs": 71
+    "syncMs": 220,
+    "syncMsOriginal": 71,
+    "audibleEndMs": 369
   },
   "whoosh-for-whip-zoom": {
     "title": "Whoosh For Whip Zoom",
     "durationMs": 2131,
-    "syncMs": 0
+    "syncMs": 1347,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 2125
   },
   "quick-air-whoosh": {
     "title": "Quick Air Whoosh",
     "durationMs": 2064,
-    "syncMs": 0
+    "syncMs": 50,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 120
   },
   "sliding-trailer-whoosh": {
     "title": "Sliding Trailer Whoosh",
     "durationMs": 1627,
-    "syncMs": 406
+    "syncMs": 489,
+    "syncMsOriginal": 406,
+    "audibleEndMs": 1377
   },
   "big-whoosh-swipe": {
     "title": "Big Whoosh Swipe",
     "durationMs": 2960,
-    "syncMs": null
+    "syncMs": 609,
+    "syncMsOriginal": null,
+    "audibleEndMs": 2544
   },
   "cinematic-sub-drop": {
     "title": "Cinematic Sub Drop",
     "durationMs": 6000,
-    "syncMs": 0
+    "syncMs": 768,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 4071
   },
   "deep-bass-thump": {
     "title": "Deep Bass Thump",
     "durationMs": 1578,
-    "syncMs": 0
+    "syncMs": 60,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 609
   },
   "distant-bass-boom": {
     "title": "Distant Bass Boom",
     "durationMs": 3320,
-    "syncMs": 0
+    "syncMs": 90,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 1776
   },
   "explosive-impact-whoosh": {
     "title": "Explosive Impact Whoosh",
     "durationMs": 2561,
-    "syncMs": 44
+    "syncMs": 170,
+    "syncMsOriginal": 44,
+    "audibleEndMs": 2145
   },
   "reverse-impact-riser": {
     "title": "High Reverse Impact Riser",
     "durationMs": 1987,
-    "syncMs": 1781
+    "syncMs": 1886,
+    "syncMsOriginal": 1781,
+    "audibleEndMs": 1916
   },
   "cymbal-reverse-riser": {
     "title": "Cymbal Reverse Riser FX",
     "durationMs": 2902,
-    "syncMs": 2739
+    "syncMs": 2863,
+    "syncMsOriginal": 2739,
+    "audibleEndMs": 2893
   },
   "airy-shimmer-riser": {
     "title": "Airy Shimmer Riser",
     "durationMs": 3060,
-    "syncMs": 248
+    "syncMs": 499,
+    "syncMsOriginal": 248,
+    "audibleEndMs": 1527
   },
   "fast-ascend-riser": {
     "title": "Fast Ascend Riser",
     "durationMs": 453,
-    "syncMs": 48
+    "syncMs": 180,
+    "syncMsOriginal": 48,
+    "audibleEndMs": 369
   },
   "tick-1": {
     "title": "Tick 1",
     "durationMs": 22,
-    "syncMs": 5
+    "syncMs": 20,
+    "syncMsOriginal": 5,
+    "audibleEndMs": 20
   },
   "crisp-block-click": {
     "title": "Crisp Block Click",
     "durationMs": 758,
-    "syncMs": 0
+    "syncMs": 20,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 100
   },
   "bubble-pop-ui-tap": {
     "title": "Bubble Pop UI Tap",
     "durationMs": 309,
-    "syncMs": 0
+    "syncMs": 50,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 130
   },
   "short-pop": {
     "title": "Pop 1",
     "durationMs": 303,
-    "syncMs": 0
+    "syncMs": 20,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 90
   },
   "cartoon-pop-up-appearance": {
     "title": "Cartoon Pop-Up Appearance",
     "durationMs": 1485,
-    "syncMs": 0
+    "syncMs": 210,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 409
   },
   "magical-sparkle-shimmer": {
     "title": "Magical Sparkle Shimmer",
     "durationMs": 6462,
-    "syncMs": 667
+    "syncMs": 798,
+    "syncMsOriginal": 667,
+    "audibleEndMs": 4989
   },
   "crystal-shimmer": {
     "title": "Crystal Shimmer",
     "durationMs": 3982,
-    "syncMs": 15
+    "syncMs": 160,
+    "syncMsOriginal": 15,
+    "audibleEndMs": 2345
   },
   "sparkle-shimmer": {
     "title": "Sparkle Shimmer",
     "durationMs": 2769,
-    "syncMs": 0
+    "syncMs": 90,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 1946
   },
   "glassy-shimmer": {
     "title": "Glassy Shimmer",
     "durationMs": 1954,
-    "syncMs": 0
+    "syncMs": 249,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 998
   },
   "soft-ui-tap": {
     "title": "Soft UI Tap",
     "durationMs": 415,
-    "syncMs": 0
+    "syncMs": 20,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 190
   },
   "mouse-click-crisp": {
     "title": "Mouse Click Crisp",
     "durationMs": 304,
-    "syncMs": 0
+    "syncMs": 40,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 220
   },
   "waterdrop-ui-click": {
     "title": "Waterdrop UI Click",
     "durationMs": 581,
-    "syncMs": 0
+    "syncMs": 100,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 200
   },
   "drop-1": {
     "title": "Drop 1",
     "durationMs": 109,
-    "syncMs": 5
+    "syncMs": 20,
+    "syncMsOriginal": 5,
+    "audibleEndMs": 60
   },
   "uplifting-success-stinger": {
     "title": "Uplifting Success Stinger",
     "durationMs": 3297,
-    "syncMs": 0
+    "syncMs": 180,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 2524
   },
   "glockenspiel-success-chime": {
     "title": "Glockenspiel Success Chime",
     "durationMs": 2534,
-    "syncMs": 0
+    "syncMs": 30,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 1317
   },
   "hit-4": {
     "title": "Hit 4",
     "durationMs": 497,
-    "syncMs": 0
+    "syncMs": 70,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 150
   },
   "punch-swish": {
     "title": "Crisp Punch Swish",
     "durationMs": 268,
-    "syncMs": 0
+    "syncMs": 60,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 259
   },
   "finger-snap": {
     "title": "Clean Finger Snap",
     "durationMs": 318,
-    "syncMs": 0
+    "syncMs": 80,
+    "syncMsOriginal": 0,
+    "audibleEndMs": 140
   },
   "camera-shutter-click": {
     "title": "Camera Shutter Click",
     "durationMs": 6222,
-    "syncMs": 201
+    "syncMs": 2514,
+    "syncMsOriginal": 201,
+    "audibleEndMs": 5128
   }
 }
