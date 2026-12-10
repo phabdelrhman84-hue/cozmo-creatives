@@ -26,7 +26,7 @@ export const reelData: ReelConfig = {
   brandName: "COZMO STATION",
   productImage: "images/balea-keratin-overnight.png", // Balea Professional Keratin Repair Over Night Fluid 100ml (خلفية شفافة)
   audioFile: "audio/bgm.mp3",
-  badgeText: "أصلي 100% • الدفع عند الاستلام",
+  badgeText: "ألماني أصلي • الدفع عند الاستلام",
   accentColor: "#262C68", // كحلي زي علبة Balea Professional
   bgColor: "#FBF2F5", // وردي فاتح هادي
 
@@ -51,7 +51,7 @@ export const reelData: ReelConfig = {
       // زاوية الثقة والاختيار الذكي
       id: "hook-c-trust",
       headline: "فلويد الليل من Balea Professional الأصلي متاح في مصر",
-      subtext: "ألماني أصلي 100% من موردين موثوقين 👇",
+      subtext: "ألماني أصلي من موردين موثوقين 👇",
       durationInSeconds: 3.5,
       isHook: true,
     },
@@ -61,12 +61,12 @@ export const reelData: ReelConfig = {
     {
       id: "ingredient",
       headline: "تركيبة فيها كيراتين وببتيدات",
-      subtext: "بتدخل جوه تركيب الشعرة وبتساعد تنعّم الأماكن المسامية",
+      subtext: "بتغذّي الشعرة وبتساعد تنعّم الأماكن المسامية",
       durationInSeconds: 4,
     },
     {
       id: "benefit",
-      headline: "بيقفل الأطراف المتضررة ويقلل التكسر",
+      headline: "بيساعد يقفل الأطراف المتضررة ويقلل التكسر",
       subtext: "وبيحمي الشعر من التقصف الجديد ومن الاحتكاك وقت النوم",
       durationInSeconds: 4,
     },

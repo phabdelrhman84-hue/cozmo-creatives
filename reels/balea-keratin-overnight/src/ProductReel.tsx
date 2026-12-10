@@ -343,8 +343,8 @@ const TrustStamp: React.FC<{ dur: number }> = ({ dur }) => {
         boxShadow: "0 14px 34px rgba(38,44,104,0.15)",
       }}
     >
-      <div style={{ fontSize: 64, fontWeight: 800, lineHeight: 1, direction: "ltr" }}>100%</div>
-      <div style={{ fontSize: 40, fontWeight: 800 }}>أصلي</div>
+      <div style={{ fontSize: 46, fontWeight: 800, lineHeight: 1.1 }}>ألماني</div>
+      <div style={{ fontSize: 46, fontWeight: 800, lineHeight: 1.1 }}>أصلي</div>
       <div style={{ fontSize: 20, fontWeight: 700, letterSpacing: 3, direction: "ltr" }}>ORIGINAL</div>
     </div>
   );
@@ -421,7 +421,7 @@ export const SceneOverlay: React.FC<{ scene: SceneItem; dur: number }> = ({ scen
     case "benefit":
       return (
         <div style={{ position: "absolute", left: 20, top: 90, display: "flex", flexDirection: "column", gap: 22, alignItems: "flex-end" }}>
-          <Pill text="قفل الأطراف المتضررة" delay={10} dur={dur} />
+          <Pill text="للأطراف المتضررة" delay={10} dur={dur} />
           <Pill text="تقليل التكسر" delay={Math.round(dur * 0.45)} dur={dur} />
           <Pill text="حماية وقت النوم" delay={Math.round(dur * 0.7)} dur={dur} />
         </div>

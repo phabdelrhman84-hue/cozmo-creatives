@@ -8,27 +8,27 @@
     "file": null
   },
   "hook-c": {
-    "duration": 3.37,
-    "file": null
+    "duration": 3.422,
+    "file": "vo/hook-c.mp3"
   },
   "ingredient": {
-    "duration": 5.43,
-    "file": null
+    "duration": 5.277,
+    "file": "vo/ingredient.mp3"
   },
   "benefit": {
-    "duration": 4.7,
-    "file": null
+    "duration": 5.251,
+    "file": "vo/benefit.mp3"
   },
   "how-to-use": {
-    "duration": 4.97,
-    "file": null
+    "duration": 5.042,
+    "file": "vo/how-to-use.mp3"
   },
   "trust": {
-    "duration": 3.7,
-    "file": null
+    "duration": 2.821,
+    "file": "vo/trust.mp3"
   },
   "cta": {
-    "duration": 4.3,
-    "file": null
+    "duration": 4.127,
+    "file": "vo/cta.mp3"
   }
 }

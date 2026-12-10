@@ -34,3 +34,9 @@ npx remotion render ProductReelV2-HookA out/Balea-Keratin-v2-HookA.mp4   # وك�
 ```
 
 الموسيقى والمؤثرات من Mixkit (رخصة مجانية للاستخدام التجاري).
+
+## الفويس المتسجل (ديسمبر 2026)
+الفويس اتسجل بصوت حقيقي، كل هوك في ملف كامل، واتقسم على المشاهد في `public/vo-recorded/{a,b,c}/`.
+الفيديوهات النهائية: `renders/Balea-Keratin-VO-HookA/B/C.mp4`.
+عشان تعيد الـ render لهوك: انسخ ملفات الفولدر بتاعه في `public/vo/` ← `node scripts/build-timings.mjs` ← `npx remotion render ProductReelV2-HookX`.
+الـ workflow بتاع GitHub بيولّد صوت آلي، فما تستخدموش للفيديوهات دي.
