@@ -1,0 +1,1658 @@
+{
+ "A": {
+  "audio": "vo/vo-a.mp3",
+  "durationMs": 32200,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "أكتر غلطة بتخلّي سيروم الكثافة ما يبيّنش نتيجة: إنك توقفيه بعد أسبوعين.",
+    "startMs": 0,
+    "endMs": 6000,
+    "pages": [
+     {
+      "startMs": 0,
+      "endMs": 1639,
+      "words": [
+       {
+        "text": "أكتر",
+        "startMs": 0,
+        "endMs": 345
+       },
+       {
+        "text": "غلطة",
+        "startMs": 345,
+        "endMs": 690
+       },
+       {
+        "text": "بتخلّي",
+        "startMs": 690,
+        "endMs": 1208
+       },
+       {
+        "text": "سيروم",
+        "startMs": 1208,
+        "endMs": 1639
+       }
+      ]
+     },
+     {
+      "startMs": 1639,
+      "endMs": 3623,
+      "words": [
+       {
+        "text": "الكثافة",
+        "startMs": 1639,
+        "endMs": 2242
+       },
+       {
+        "text": "ما",
+        "startMs": 2242,
+        "endMs": 2415
+       },
+       {
+        "text": "يبيّنش",
+        "startMs": 2415,
+        "endMs": 2932
+       },
+       {
+        "text": "نتيجة:",
+        "startMs": 2932,
+        "endMs": 3623
+       }
+      ]
+     },
+     {
+      "startMs": 3623,
+      "endMs": 5520,
+      "words": [
+       {
+        "text": "إنك",
+        "startMs": 3623,
+        "endMs": 3881
+       },
+       {
+        "text": "توقفيه",
+        "startMs": 3881,
+        "endMs": 4399
+       },
+       {
+        "text": "بعد",
+        "startMs": 4399,
+        "endMs": 4658
+       },
+       {
+        "text": "أسبوعين.",
+        "startMs": 4658,
+        "endMs": 5520
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "intro",
+    "text": "ده سيروم The Ordinary للكثافة، من أشهر سيرومات الشعر في العالم.",
+    "startMs": 6000,
+    "endMs": 9460,
+    "pages": [
+     {
+      "startMs": 6000,
+      "endMs": 7564,
+      "words": [
+       {
+        "text": "ده",
+        "startMs": 6000,
+        "endMs": 6112
+       },
+       {
+        "text": "سيروم",
+        "startMs": 6112,
+        "endMs": 6391
+       },
+       {
+        "text": "The Ordinary",
+        "startMs": 6391,
+        "endMs": 7005
+       },
+       {
+        "text": "للكثافة،",
+        "startMs": 7005,
+        "endMs": 7564
+       }
+      ]
+     },
+     {
+      "startMs": 7564,
+      "endMs": 8569,
+      "words": [
+       {
+        "text": "من",
+        "startMs": 7564,
+        "endMs": 7675
+       },
+       {
+        "text": "أشهر",
+        "startMs": 7675,
+        "endMs": 7899
+       },
+       {
+        "text": "سيرومات",
+        "startMs": 7899,
+        "endMs": 8290
+       },
+       {
+        "text": "الشعر",
+        "startMs": 8290,
+        "endMs": 8569
+       }
+      ]
+     },
+     {
+      "startMs": 8569,
+      "endMs": 9183,
+      "words": [
+       {
+        "text": "في",
+        "startMs": 8569,
+        "endMs": 8681
+       },
+       {
+        "text": "العالم.",
+        "startMs": 8681,
+        "endMs": 9183
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "فيه ببتيدات ومستخلصات نباتية زي Redensyl و Capixyl وكافيين، بتدعم صحة فروة الراس وبتساعد شعرك يبان أكثف.",
+    "startMs": 9460,
+    "endMs": 17080,
+    "pages": [
+     {
+      "startMs": 9460,
+      "endMs": 11345,
+      "words": [
+       {
+        "text": "فيه",
+        "startMs": 9460,
+        "endMs": 9686
+       },
+       {
+        "text": "ببتيدات",
+        "startMs": 9686,
+        "endMs": 10214
+       },
+       {
+        "text": "ومستخلصات",
+        "startMs": 10214,
+        "endMs": 10892
+       },
+       {
+        "text": "نباتية",
+        "startMs": 10892,
+        "endMs": 11345
+       }
+      ]
+     },
+     {
+      "startMs": 11345,
+      "endMs": 12777,
+      "words": [
+       {
+        "text": "زي",
+        "startMs": 11345,
+        "endMs": 11495
+       },
+       {
+        "text": "Redensyl",
+        "startMs": 11495,
+        "endMs": 12023
+       },
+       {
+        "text": "و",
+        "startMs": 12023,
+        "endMs": 12174
+       },
+       {
+        "text": "Capixyl",
+        "startMs": 12174,
+        "endMs": 12777
+       }
+      ]
+     },
+     {
+      "startMs": 12777,
+      "endMs": 13531,
+      "words": [
+       {
+        "text": "وكافيين،",
+        "startMs": 12777,
+        "endMs": 13531
+       }
+      ]
+     },
+     {
+      "startMs": 13531,
+      "endMs": 14812,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 13531,
+        "endMs": 13907
+       },
+       {
+        "text": "صحة",
+        "startMs": 13907,
+        "endMs": 14134
+       },
+       {
+        "text": "فروة",
+        "startMs": 14134,
+        "endMs": 14435
+       },
+       {
+        "text": "الراس",
+        "startMs": 14435,
+        "endMs": 14812
+       }
+      ]
+     },
+     {
+      "startMs": 14812,
+      "endMs": 16470,
+      "words": [
+       {
+        "text": "وبتساعد",
+        "startMs": 14812,
+        "endMs": 15340
+       },
+       {
+        "text": "شعرك",
+        "startMs": 15340,
+        "endMs": 15641
+       },
+       {
+        "text": "يبان",
+        "startMs": 15641,
+        "endMs": 15943
+       },
+       {
+        "text": "أكثف.",
+        "startMs": 15943,
+        "endMs": 16470
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة راس نضيفة وناشفة بالليل، دلّكي كويس ومتشطفيهوش.",
+    "startMs": 17080,
+    "endMs": 21940,
+    "pages": [
+     {
+      "startMs": 17080,
+      "endMs": 18141,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 17080,
+        "endMs": 17307
+       },
+       {
+        "text": "نقطة",
+        "startMs": 17307,
+        "endMs": 17610
+       },
+       {
+        "text": "على",
+        "startMs": 17610,
+        "endMs": 17838
+       },
+       {
+        "text": "فروة",
+        "startMs": 17838,
+        "endMs": 18141
+       }
+      ]
+     },
+     {
+      "startMs": 18141,
+      "endMs": 19884,
+      "words": [
+       {
+        "text": "راس",
+        "startMs": 18141,
+        "endMs": 18368
+       },
+       {
+        "text": "نضيفة",
+        "startMs": 18368,
+        "endMs": 18747
+       },
+       {
+        "text": "وناشفة",
+        "startMs": 18747,
+        "endMs": 19202
+       },
+       {
+        "text": "بالليل،",
+        "startMs": 19202,
+        "endMs": 19884
+       }
+      ]
+     },
+     {
+      "startMs": 19884,
+      "endMs": 21551,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 19884,
+        "endMs": 20263
+       },
+       {
+        "text": "كويس",
+        "startMs": 20263,
+        "endMs": 20566
+       },
+       {
+        "text": "ومتشطفيهوش.",
+        "startMs": 20566,
+        "endMs": 21551
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "consistency",
+    "text": "السر في الاستمرار.. الفرق بيبان مع الوقت، مش من أول أسبوع.",
+    "startMs": 21940,
+    "endMs": 26240,
+    "pages": [
+     {
+      "startMs": 21940,
+      "endMs": 23284,
+      "words": [
+       {
+        "text": "السر",
+        "startMs": 21940,
+        "endMs": 22239
+       },
+       {
+        "text": "في",
+        "startMs": 22239,
+        "endMs": 22388
+       },
+       {
+        "text": "الاستمرار..",
+        "startMs": 22388,
+        "endMs": 23284
+       }
+      ]
+     },
+     {
+      "startMs": 23284,
+      "endMs": 24776,
+      "words": [
+       {
+        "text": "الفرق",
+        "startMs": 23284,
+        "endMs": 23657
+       },
+       {
+        "text": "بيبان",
+        "startMs": 23657,
+        "endMs": 24030
+       },
+       {
+        "text": "مع",
+        "startMs": 24030,
+        "endMs": 24179
+       },
+       {
+        "text": "الوقت،",
+        "startMs": 24179,
+        "endMs": 24776
+       }
+      ]
+     },
+     {
+      "startMs": 24776,
+      "endMs": 25896,
+      "words": [
+       {
+        "text": "مش",
+        "startMs": 24776,
+        "endMs": 24926
+       },
+       {
+        "text": "من",
+        "startMs": 24926,
+        "endMs": 25075
+       },
+       {
+        "text": "أول",
+        "startMs": 25075,
+        "endMs": 25299
+       },
+       {
+        "text": "أسبوع.",
+        "startMs": 25299,
+        "endMs": 25896
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "trust",
+    "text": "أصلي من موردين موثوقين، والدفع عند الاستلام بعد المعاينة.",
+    "startMs": 26240,
+    "endMs": 29920,
+    "pages": [
+     {
+      "startMs": 26240,
+      "endMs": 27645,
+      "words": [
+       {
+        "text": "أصلي",
+        "startMs": 26240,
+        "endMs": 26496
+       },
+       {
+        "text": "من",
+        "startMs": 26496,
+        "endMs": 26623
+       },
+       {
+        "text": "موردين",
+        "startMs": 26623,
+        "endMs": 27007
+       },
+       {
+        "text": "موثوقين،",
+        "startMs": 27007,
+        "endMs": 27645
+       }
+      ]
+     },
+     {
+      "startMs": 27645,
+      "endMs": 29626,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 27645,
+        "endMs": 28029
+       },
+       {
+        "text": "عند",
+        "startMs": 28029,
+        "endMs": 28220
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 28220,
+        "endMs": 28731
+       },
+       {
+        "text": "بعد",
+        "startMs": 28731,
+        "endMs": 28923
+       },
+       {
+        "text": "المعاينة.",
+        "startMs": 28923,
+        "endMs": 29626
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه دلوقتي من Cozmo Station.",
+    "startMs": 29920,
+    "endMs": 31780,
+    "pages": [
+     {
+      "startMs": 29920,
+      "endMs": 31780,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 29920,
+        "endMs": 30305
+       },
+       {
+        "text": "دلوقتي",
+        "startMs": 30305,
+        "endMs": 30690
+       },
+       {
+        "text": "من",
+        "startMs": 30690,
+        "endMs": 30818
+       },
+       {
+        "text": "Cozmo",
+        "startMs": 30818,
+        "endMs": 31139
+       },
+       {
+        "text": "Station.",
+        "startMs": 31139,
+        "endMs": 31780
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "B": {
+  "audio": "vo/vo-b.mp3",
+  "durationMs": 33560,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "6 تقنيات في إزازة واحدة.. ليه سيروم The Ordinary ده الأشهر لكثافة الشعر؟",
+    "startMs": 0,
+    "endMs": 5400,
+    "pages": [
+     {
+      "startMs": 0,
+      "endMs": 1280,
+      "words": [
+       {
+        "text": "6",
+        "startMs": 0,
+        "endMs": 301
+       },
+       {
+        "text": "تقنيات",
+        "startMs": 301,
+        "endMs": 753
+       },
+       {
+        "text": "في",
+        "startMs": 753,
+        "endMs": 903
+       },
+       {
+        "text": "إزازة",
+        "startMs": 903,
+        "endMs": 1280
+       }
+      ]
+     },
+     {
+      "startMs": 1280,
+      "endMs": 1882,
+      "words": [
+       {
+        "text": "واحدة..",
+        "startMs": 1280,
+        "endMs": 1882
+       }
+      ]
+     },
+     {
+      "startMs": 1882,
+      "endMs": 3463,
+      "words": [
+       {
+        "text": "ليه",
+        "startMs": 1882,
+        "endMs": 2108
+       },
+       {
+        "text": "سيروم",
+        "startMs": 2108,
+        "endMs": 2484
+       },
+       {
+        "text": "The Ordinary",
+        "startMs": 2484,
+        "endMs": 3312
+       },
+       {
+        "text": "ده",
+        "startMs": 3312,
+        "endMs": 3463
+       }
+      ]
+     },
+     {
+      "startMs": 3463,
+      "endMs": 4968,
+      "words": [
+       {
+        "text": "الأشهر",
+        "startMs": 3463,
+        "endMs": 3914
+       },
+       {
+        "text": "لكثافة",
+        "startMs": 3914,
+        "endMs": 4366
+       },
+       {
+        "text": "الشعر؟",
+        "startMs": 4366,
+        "endMs": 4968
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "intro",
+    "text": "ده سيروم The Ordinary للكثافة، من أشهر سيرومات الشعر في العالم.",
+    "startMs": 5400,
+    "endMs": 9520,
+    "pages": [
+     {
+      "startMs": 5400,
+      "endMs": 7262,
+      "words": [
+       {
+        "text": "ده",
+        "startMs": 5400,
+        "endMs": 5533
+       },
+       {
+        "text": "سيروم",
+        "startMs": 5533,
+        "endMs": 5865
+       },
+       {
+        "text": "The Ordinary",
+        "startMs": 5865,
+        "endMs": 6597
+       },
+       {
+        "text": "للكثافة،",
+        "startMs": 6597,
+        "endMs": 7262
+       }
+      ]
+     },
+     {
+      "startMs": 7262,
+      "endMs": 8459,
+      "words": [
+       {
+        "text": "من",
+        "startMs": 7262,
+        "endMs": 7395
+       },
+       {
+        "text": "أشهر",
+        "startMs": 7395,
+        "endMs": 7661
+       },
+       {
+        "text": "سيرومات",
+        "startMs": 7661,
+        "endMs": 8126
+       },
+       {
+        "text": "الشعر",
+        "startMs": 8126,
+        "endMs": 8459
+       }
+      ]
+     },
+     {
+      "startMs": 8459,
+      "endMs": 9190,
+      "words": [
+       {
+        "text": "في",
+        "startMs": 8459,
+        "endMs": 8592
+       },
+       {
+        "text": "العالم.",
+        "startMs": 8592,
+        "endMs": 9190
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "فيه ببتيدات ومستخلصات نباتية زي Redensyl و Capixyl وكافيين، بتدعم صحة فروة الراس وبتساعد شعرك يبان أكثف.",
+    "startMs": 9520,
+    "endMs": 17800,
+    "pages": [
+     {
+      "startMs": 9520,
+      "endMs": 11568,
+      "words": [
+       {
+        "text": "فيه",
+        "startMs": 9520,
+        "endMs": 9766
+       },
+       {
+        "text": "ببتيدات",
+        "startMs": 9766,
+        "endMs": 10339
+       },
+       {
+        "text": "ومستخلصات",
+        "startMs": 10339,
+        "endMs": 11076
+       },
+       {
+        "text": "نباتية",
+        "startMs": 11076,
+        "endMs": 11568
+       }
+      ]
+     },
+     {
+      "startMs": 11568,
+      "endMs": 13124,
+      "words": [
+       {
+        "text": "زي",
+        "startMs": 11568,
+        "endMs": 11732
+       },
+       {
+        "text": "Redensyl",
+        "startMs": 11732,
+        "endMs": 12305
+       },
+       {
+        "text": "و",
+        "startMs": 12305,
+        "endMs": 12469
+       },
+       {
+        "text": "Capixyl",
+        "startMs": 12469,
+        "endMs": 13124
+       }
+      ]
+     },
+     {
+      "startMs": 13124,
+      "endMs": 13943,
+      "words": [
+       {
+        "text": "وكافيين،",
+        "startMs": 13124,
+        "endMs": 13943
+       }
+      ]
+     },
+     {
+      "startMs": 13943,
+      "endMs": 15336,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 13943,
+        "endMs": 14353
+       },
+       {
+        "text": "صحة",
+        "startMs": 14353,
+        "endMs": 14598
+       },
+       {
+        "text": "فروة",
+        "startMs": 14598,
+        "endMs": 14926
+       },
+       {
+        "text": "الراس",
+        "startMs": 14926,
+        "endMs": 15336
+       }
+      ]
+     },
+     {
+      "startMs": 15336,
+      "endMs": 17138,
+      "words": [
+       {
+        "text": "وبتساعد",
+        "startMs": 15336,
+        "endMs": 15909
+       },
+       {
+        "text": "شعرك",
+        "startMs": 15909,
+        "endMs": 16237
+       },
+       {
+        "text": "يبان",
+        "startMs": 16237,
+        "endMs": 16564
+       },
+       {
+        "text": "أكثف.",
+        "startMs": 16564,
+        "endMs": 17138
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة راس نضيفة وناشفة بالليل، دلّكي كويس ومتشطفيهوش.",
+    "startMs": 17800,
+    "endMs": 22700,
+    "pages": [
+     {
+      "startMs": 17800,
+      "endMs": 18870,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 17800,
+        "endMs": 18029
+       },
+       {
+        "text": "نقطة",
+        "startMs": 18029,
+        "endMs": 18335
+       },
+       {
+        "text": "على",
+        "startMs": 18335,
+        "endMs": 18564
+       },
+       {
+        "text": "فروة",
+        "startMs": 18564,
+        "endMs": 18870
+       }
+      ]
+     },
+     {
+      "startMs": 18870,
+      "endMs": 20627,
+      "words": [
+       {
+        "text": "راس",
+        "startMs": 18870,
+        "endMs": 19099
+       },
+       {
+        "text": "نضيفة",
+        "startMs": 19099,
+        "endMs": 19481
+       },
+       {
+        "text": "وناشفة",
+        "startMs": 19481,
+        "endMs": 19939
+       },
+       {
+        "text": "بالليل،",
+        "startMs": 19939,
+        "endMs": 20627
+       }
+      ]
+     },
+     {
+      "startMs": 20627,
+      "endMs": 22308,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 20627,
+        "endMs": 21009
+       },
+       {
+        "text": "كويس",
+        "startMs": 21009,
+        "endMs": 21315
+       },
+       {
+        "text": "ومتشطفيهوش.",
+        "startMs": 21315,
+        "endMs": 22308
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "consistency",
+    "text": "السر في الاستمرار.. الفرق بيبان مع الوقت، مش من أول أسبوع.",
+    "startMs": 22700,
+    "endMs": 27030,
+    "pages": [
+     {
+      "startMs": 22700,
+      "endMs": 24053,
+      "words": [
+       {
+        "text": "السر",
+        "startMs": 22700,
+        "endMs": 23001
+       },
+       {
+        "text": "في",
+        "startMs": 23001,
+        "endMs": 23151
+       },
+       {
+        "text": "الاستمرار..",
+        "startMs": 23151,
+        "endMs": 24053
+       }
+      ]
+     },
+     {
+      "startMs": 24053,
+      "endMs": 25556,
+      "words": [
+       {
+        "text": "الفرق",
+        "startMs": 24053,
+        "endMs": 24429
+       },
+       {
+        "text": "بيبان",
+        "startMs": 24429,
+        "endMs": 24805
+       },
+       {
+        "text": "مع",
+        "startMs": 24805,
+        "endMs": 24955
+       },
+       {
+        "text": "الوقت،",
+        "startMs": 24955,
+        "endMs": 25556
+       }
+      ]
+     },
+     {
+      "startMs": 25556,
+      "endMs": 26684,
+      "words": [
+       {
+        "text": "مش",
+        "startMs": 25556,
+        "endMs": 25706
+       },
+       {
+        "text": "من",
+        "startMs": 25706,
+        "endMs": 25857
+       },
+       {
+        "text": "أول",
+        "startMs": 25857,
+        "endMs": 26082
+       },
+       {
+        "text": "أسبوع.",
+        "startMs": 26082,
+        "endMs": 26684
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "trust",
+    "text": "أصلي من موردين موثوقين، والدفع عند الاستلام بعد المعاينة.",
+    "startMs": 27030,
+    "endMs": 31430,
+    "pages": [
+     {
+      "startMs": 27030,
+      "endMs": 28710,
+      "words": [
+       {
+        "text": "أصلي",
+        "startMs": 27030,
+        "endMs": 27336
+       },
+       {
+        "text": "من",
+        "startMs": 27336,
+        "endMs": 27488
+       },
+       {
+        "text": "موردين",
+        "startMs": 27488,
+        "endMs": 27947
+       },
+       {
+        "text": "موثوقين،",
+        "startMs": 27947,
+        "endMs": 28710
+       }
+      ]
+     },
+     {
+      "startMs": 28710,
+      "endMs": 31078,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 28710,
+        "endMs": 29169
+       },
+       {
+        "text": "عند",
+        "startMs": 29169,
+        "endMs": 29398
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 29398,
+        "endMs": 30009
+       },
+       {
+        "text": "بعد",
+        "startMs": 30009,
+        "endMs": 30238
+       },
+       {
+        "text": "المعاينة.",
+        "startMs": 30238,
+        "endMs": 31078
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه دلوقتي من Cozmo Station.",
+    "startMs": 31430,
+    "endMs": 33300,
+    "pages": [
+     {
+      "startMs": 31430,
+      "endMs": 33300,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 31430,
+        "endMs": 31817
+       },
+       {
+        "text": "دلوقتي",
+        "startMs": 31817,
+        "endMs": 32204
+       },
+       {
+        "text": "من",
+        "startMs": 32204,
+        "endMs": 32333
+       },
+       {
+        "text": "Cozmo",
+        "startMs": 32333,
+        "endMs": 32655
+       },
+       {
+        "text": "Station.",
+        "startMs": 32655,
+        "endMs": 33300
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "C": {
+  "audio": "vo/vo-c.mp3",
+  "durationMs": 34960,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "سيروم The Ordinary الأصلي للكثافة.. وتقدري تعاينيه قبل ما تدفعي.",
+    "startMs": 0,
+    "endMs": 5040,
+    "pages": [
+     {
+      "startMs": 0,
+      "endMs": 2558,
+      "words": [
+       {
+        "text": "سيروم",
+        "startMs": 0,
+        "endMs": 400
+       },
+       {
+        "text": "The Ordinary",
+        "startMs": 400,
+        "endMs": 1279
+       },
+       {
+        "text": "الأصلي",
+        "startMs": 1279,
+        "endMs": 1759
+       },
+       {
+        "text": "للكثافة..",
+        "startMs": 1759,
+        "endMs": 2558
+       }
+      ]
+     },
+     {
+      "startMs": 2558,
+      "endMs": 4637,
+      "words": [
+       {
+        "text": "وتقدري",
+        "startMs": 2558,
+        "endMs": 3038
+       },
+       {
+        "text": "تعاينيه",
+        "startMs": 3038,
+        "endMs": 3598
+       },
+       {
+        "text": "قبل",
+        "startMs": 3598,
+        "endMs": 3837
+       },
+       {
+        "text": "ما",
+        "startMs": 3837,
+        "endMs": 3997
+       },
+       {
+        "text": "تدفعي.",
+        "startMs": 3997,
+        "endMs": 4637
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "intro",
+    "text": "ده سيروم The Ordinary للكثافة، من أشهر سيرومات الشعر في العالم.",
+    "startMs": 5040,
+    "endMs": 9730,
+    "pages": [
+     {
+      "startMs": 5040,
+      "endMs": 7160,
+      "words": [
+       {
+        "text": "ده",
+        "startMs": 5040,
+        "endMs": 5191
+       },
+       {
+        "text": "سيروم",
+        "startMs": 5191,
+        "endMs": 5570
+       },
+       {
+        "text": "The Ordinary",
+        "startMs": 5570,
+        "endMs": 6403
+       },
+       {
+        "text": "للكثافة،",
+        "startMs": 6403,
+        "endMs": 7160
+       }
+      ]
+     },
+     {
+      "startMs": 7160,
+      "endMs": 8522,
+      "words": [
+       {
+        "text": "من",
+        "startMs": 7160,
+        "endMs": 7311
+       },
+       {
+        "text": "أشهر",
+        "startMs": 7311,
+        "endMs": 7614
+       },
+       {
+        "text": "سيرومات",
+        "startMs": 7614,
+        "endMs": 8144
+       },
+       {
+        "text": "الشعر",
+        "startMs": 8144,
+        "endMs": 8522
+       }
+      ]
+     },
+     {
+      "startMs": 8522,
+      "endMs": 9355,
+      "words": [
+       {
+        "text": "في",
+        "startMs": 8522,
+        "endMs": 8674
+       },
+       {
+        "text": "العالم.",
+        "startMs": 8674,
+        "endMs": 9355
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "فيه ببتيدات ومستخلصات نباتية زي Redensyl و Capixyl وكافيين، بتدعم صحة فروة الراس وبتساعد شعرك يبان أكثف.",
+    "startMs": 9730,
+    "endMs": 18460,
+    "pages": [
+     {
+      "startMs": 9730,
+      "endMs": 11889,
+      "words": [
+       {
+        "text": "فيه",
+        "startMs": 9730,
+        "endMs": 9989
+       },
+       {
+        "text": "ببتيدات",
+        "startMs": 9989,
+        "endMs": 10594
+       },
+       {
+        "text": "ومستخلصات",
+        "startMs": 10594,
+        "endMs": 11371
+       },
+       {
+        "text": "نباتية",
+        "startMs": 11371,
+        "endMs": 11889
+       }
+      ]
+     },
+     {
+      "startMs": 11889,
+      "endMs": 13530,
+      "words": [
+       {
+        "text": "زي",
+        "startMs": 11889,
+        "endMs": 12062
+       },
+       {
+        "text": "Redensyl",
+        "startMs": 12062,
+        "endMs": 12666
+       },
+       {
+        "text": "و",
+        "startMs": 12666,
+        "endMs": 12839
+       },
+       {
+        "text": "Capixyl",
+        "startMs": 12839,
+        "endMs": 13530
+       }
+      ]
+     },
+     {
+      "startMs": 13530,
+      "endMs": 14394,
+      "words": [
+       {
+        "text": "وكافيين،",
+        "startMs": 13530,
+        "endMs": 14394
+       }
+      ]
+     },
+     {
+      "startMs": 14394,
+      "endMs": 15862,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 14394,
+        "endMs": 14825
+       },
+       {
+        "text": "صحة",
+        "startMs": 14825,
+        "endMs": 15084
+       },
+       {
+        "text": "فروة",
+        "startMs": 15084,
+        "endMs": 15430
+       },
+       {
+        "text": "الراس",
+        "startMs": 15430,
+        "endMs": 15862
+       }
+      ]
+     },
+     {
+      "startMs": 15862,
+      "endMs": 17762,
+      "words": [
+       {
+        "text": "وبتساعد",
+        "startMs": 15862,
+        "endMs": 16466
+       },
+       {
+        "text": "شعرك",
+        "startMs": 16466,
+        "endMs": 16812
+       },
+       {
+        "text": "يبان",
+        "startMs": 16812,
+        "endMs": 17157
+       },
+       {
+        "text": "أكثف.",
+        "startMs": 17157,
+        "endMs": 17762
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة راس نضيفة وناشفة بالليل، دلّكي كويس ومتشطفيهوش.",
+    "startMs": 18460,
+    "endMs": 23550,
+    "pages": [
+     {
+      "startMs": 18460,
+      "endMs": 19571,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 18460,
+        "endMs": 18698
+       },
+       {
+        "text": "نقطة",
+        "startMs": 18698,
+        "endMs": 19016
+       },
+       {
+        "text": "على",
+        "startMs": 19016,
+        "endMs": 19254
+       },
+       {
+        "text": "فروة",
+        "startMs": 19254,
+        "endMs": 19571
+       }
+      ]
+     },
+     {
+      "startMs": 19571,
+      "endMs": 21397,
+      "words": [
+       {
+        "text": "راس",
+        "startMs": 19571,
+        "endMs": 19809
+       },
+       {
+        "text": "نضيفة",
+        "startMs": 19809,
+        "endMs": 20206
+       },
+       {
+        "text": "وناشفة",
+        "startMs": 20206,
+        "endMs": 20682
+       },
+       {
+        "text": "بالليل،",
+        "startMs": 20682,
+        "endMs": 21397
+       }
+      ]
+     },
+     {
+      "startMs": 21397,
+      "endMs": 23143,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 21397,
+        "endMs": 21794
+       },
+       {
+        "text": "كويس",
+        "startMs": 21794,
+        "endMs": 22111
+       },
+       {
+        "text": "ومتشطفيهوش.",
+        "startMs": 22111,
+        "endMs": 23143
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "consistency",
+    "text": "السر في الاستمرار.. الفرق بيبان مع الوقت، مش من أول أسبوع.",
+    "startMs": 23550,
+    "endMs": 27850,
+    "pages": [
+     {
+      "startMs": 23550,
+      "endMs": 24894,
+      "words": [
+       {
+        "text": "السر",
+        "startMs": 23550,
+        "endMs": 23849
+       },
+       {
+        "text": "في",
+        "startMs": 23849,
+        "endMs": 23998
+       },
+       {
+        "text": "الاستمرار..",
+        "startMs": 23998,
+        "endMs": 24894
+       }
+      ]
+     },
+     {
+      "startMs": 24894,
+      "endMs": 26386,
+      "words": [
+       {
+        "text": "الفرق",
+        "startMs": 24894,
+        "endMs": 25267
+       },
+       {
+        "text": "بيبان",
+        "startMs": 25267,
+        "endMs": 25640
+       },
+       {
+        "text": "مع",
+        "startMs": 25640,
+        "endMs": 25789
+       },
+       {
+        "text": "الوقت،",
+        "startMs": 25789,
+        "endMs": 26386
+       }
+      ]
+     },
+     {
+      "startMs": 26386,
+      "endMs": 27506,
+      "words": [
+       {
+        "text": "مش",
+        "startMs": 26386,
+        "endMs": 26536
+       },
+       {
+        "text": "من",
+        "startMs": 26536,
+        "endMs": 26685
+       },
+       {
+        "text": "أول",
+        "startMs": 26685,
+        "endMs": 26909
+       },
+       {
+        "text": "أسبوع.",
+        "startMs": 26909,
+        "endMs": 27506
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "trust",
+    "text": "أصلي من موردين موثوقين، والدفع عند الاستلام بعد المعاينة.",
+    "startMs": 27850,
+    "endMs": 32550,
+    "pages": [
+     {
+      "startMs": 27850,
+      "endMs": 29645,
+      "words": [
+       {
+        "text": "أصلي",
+        "startMs": 27850,
+        "endMs": 28176
+       },
+       {
+        "text": "من",
+        "startMs": 28176,
+        "endMs": 28340
+       },
+       {
+        "text": "موردين",
+        "startMs": 28340,
+        "endMs": 28829
+       },
+       {
+        "text": "موثوقين،",
+        "startMs": 28829,
+        "endMs": 29645
+       }
+      ]
+     },
+     {
+      "startMs": 29645,
+      "endMs": 32174,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 29645,
+        "endMs": 30134
+       },
+       {
+        "text": "عند",
+        "startMs": 30134,
+        "endMs": 30379
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 30379,
+        "endMs": 31032
+       },
+       {
+        "text": "بعد",
+        "startMs": 31032,
+        "endMs": 31277
+       },
+       {
+        "text": "المعاينة.",
+        "startMs": 31277,
+        "endMs": 32174
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه دلوقتي من Cozmo Station.",
+    "startMs": 32550,
+    "endMs": 34590,
+    "pages": [
+     {
+      "startMs": 32550,
+      "endMs": 34590,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 32550,
+        "endMs": 32972
+       },
+       {
+        "text": "دلوقتي",
+        "startMs": 32972,
+        "endMs": 33394
+       },
+       {
+        "text": "من",
+        "startMs": 33394,
+        "endMs": 33535
+       },
+       {
+        "text": "Cozmo",
+        "startMs": 33535,
+        "endMs": 33887
+       },
+       {
+        "text": "Station.",
+        "startMs": 33887,
+        "endMs": 34590
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
