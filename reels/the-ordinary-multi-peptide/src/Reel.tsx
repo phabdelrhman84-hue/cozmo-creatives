@@ -19,14 +19,17 @@ import voData from "./voData.json";
 
 export const FPS = 30;
 const TAIL_MS = 700;
-type Key = "A" | "B" | "C";
+export type Key = "A" | "B" | "C" | "P1" | "P2" | "P3" | "B1" | "B2" | "B3";
 type Word = { text: string; startMs: number; endMs: number };
 type Page = { startMs: number; endMs: number; words: Word[] };
 type Sentence = { scene: string; text: string; startMs: number; endMs: number; pages: Page[] };
 type Vo = { audio: string; durationMs: number; sentences: Sentence[] };
 const VO = voData as unknown as Record<Key, Vo>;
 
-export const totalFrames = (k: Key) => Math.ceil(((VO[k].sentences[6].endMs + TAIL_MS) / 1000) * FPS);
+export const totalFrames = (k: Key) => {
+  const ss = VO[k].sentences;
+  return Math.ceil(((ss[ss.length - 1].endMs + TAIL_MS) / 1000) * FPS);
+};
 
 const fontFamily = "Cairo";
 for (const subset of ["arabic", "latin"]) {
@@ -45,7 +48,10 @@ const LINE = "#EBDDE3";
 const SAFE = { top: 220, bottom: 320, right: 150, left: 60 };
 
 const ms2f = (ms: number) => Math.round((ms / 1000) * FPS);
-const KEYWORDS = ["أسبوعين.", "غلطة", "6", "تقنيات", "الأصلي", "تعاينيه", "الاستمرار..", "أصلي", "المعاينة.", "أكثف."];
+const KEYWORDS = ["أسبوعين", "غلطة", "6", "تقنيات", "الأصلي", "تعاينيه", "الاستمرار", "أصلي", "المعاينة", "أكثف",
+  "بفرق", "أغلى", "تجارب", "خطوة", "واحدة", "إزازة", "دقيقة", "محتارة"];
+const isKey = (t: string) => KEYWORDS.includes(t.replace(/[.،:؟]+$/, ""));
+const RED = "#C0392B";
 
 // الكلمات الإنجليزية جوه جملة عربي بتتعزل عشان الترتيب ما يتلخبطش
 const W: React.FC<{ t: string; style?: React.CSSProperties }> = ({ t, style }) => {
@@ -135,9 +141,15 @@ const Check: React.FC<{ t: React.ReactNode; delay: number }> = ({ t, delay }) =>
 type SceneProps = { s: Sentence; durF: number; hook: Key };
 
 const HOOK_BADGE: Record<Key, { t: string; c: string }> = {
-  A: { t: "✕ غلطة شائعة", c: "#C0392B" },
+  A: { t: "✕ غلطة شائعة", c: RED },
   B: { t: "6 تقنيات", c: TEAL },
   C: { t: "✓ أصلي + معاينة", c: TEAL },
+  P1: { t: "جرّبتي كتير؟", c: PINK },
+  P2: { t: "✕ أغلى غلطة", c: RED },
+  P3: { t: "أصلي ولا تقليد؟", c: RED },
+  B1: { t: "قبل ← بعد", c: TEAL },
+  B2: { t: "قبل ← بعد", c: TEAL },
+  B3: { t: "قبل ← بعد", c: TEAL },
 };
 
 const HookScene: React.FC<SceneProps> = ({ s, durF, hook }) => {
@@ -146,24 +158,27 @@ const HookScene: React.FC<SceneProps> = ({ s, durF, hook }) => {
   const words = s.pages.flatMap((p) => p.words);
   const badge = HOOK_BADGE[hook];
   const bp = pop(frame, fps, 0, 11);
+  const nChars = words.reduce((a, w) => a + w.text.length, 0);
+  const size = nChars > 52 ? 70 : nChars > 40 ? 78 : 86;
+  const red = hook === "A" || hook === "P2" || hook === "P3";
   return (
     <AbsoluteFill>
       <div style={{ position: "absolute", top: SAFE.top + 10, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
         <div style={{ background: badge.c, color: "#fff", fontSize: 42, fontWeight: 800, padding: "12px 36px", borderRadius: 999, direction: "rtl", transform: `scale(${bp})` }}>{badge.t}</div>
       </div>
-      <div style={{ position: "absolute", top: SAFE.top + 130, left: SAFE.left + 10, right: SAFE.right - 30, direction: "rtl", textAlign: "center", fontSize: 86, fontWeight: 800, lineHeight: 1.32, color: INK }}>
+      <div style={{ position: "absolute", top: SAFE.top + 130, left: SAFE.left + 10, right: SAFE.right - 30, direction: "rtl", textAlign: "center", fontSize: size, fontWeight: 800, lineHeight: 1.32, color: INK }}>
         {words.map((w, i) => {
           const f = ms2f(w.startMs - s.startMs) - 2;
           const p = pop(frame, fps, f, 14);
-          const key = KEYWORDS.includes(w.text);
+          const key = isKey(w.text);
           return (
             <span key={i} style={{ display: "inline-block", margin: "0 10px", opacity: p, transform: `translateY(${(1 - p) * 30}px)` }}>
-              <W t={w.text} style={{ color: key ? (hook === "A" ? "#C0392B" : PINK) : /[A-Za-z]/.test(w.text) ? TEAL : INK }} />
+              <W t={w.text} style={{ color: key ? (red ? RED : PINK) : /[A-Za-z]/.test(w.text) ? TEAL : INK }} />
             </span>
           );
         })}
       </div>
-      <Product h={760} y={880} dur={durF} delay={6} zoomFrom={1} zoomTo={1.08} />
+      <Product h={nChars > 52 ? 680 : 760} y={nChars > 52 ? 960 : 880} dur={durF} delay={6} zoomFrom={1} zoomTo={1.08} />
     </AbsoluteFill>
   );
 };
@@ -182,7 +197,7 @@ const IngredientsScene: React.FC<SceneProps> = ({ s, durF }) => {
   const step = Math.max(6, Math.floor((durF * 0.6) / names.length));
   return (
     <AbsoluteFill>
-      <Title size={64} sub="بتدعم صحة فروة الراس">ببتيدات + <span style={{ color: TEAL }}>مستخلصات نباتية</span></Title>
+      <Title size={64} sub="بتدعم كثافة ومظهر الشعر">ببتيدات + <span style={{ color: TEAL }}>مستخلصات نباتية</span></Title>
       <Product h={720} y={640} dur={durF} zoomFrom={1} zoomTo={1.05} />
       {names.map((n, i) => {
         const right = i % 2 === 0;
@@ -197,8 +212,8 @@ const IngredientsScene: React.FC<SceneProps> = ({ s, durF }) => {
 
 const HowtoScene: React.FC<SceneProps> = ({ durF }) => {
   const steps = [
-    ["1", "فروة راس نضيفة وناشفة", "بالليل قبل النوم"],
-    ["2", "كام نقطة بالقطّارة", "ودلّكي فروة الراس كويس"],
+    ["1", "فروة راس ناشفة", "بالليل قبل النوم"],
+    ["2", "كام نقطة بالقطّارة", "ودلّكي دقيقة"],
     ["3", "من غير شطف", "مرة واحدة كل يوم"],
   ];
   const step = Math.floor((durF * 0.7) / 3);
@@ -296,9 +311,107 @@ const CtaScene: React.FC<SceneProps> = ({ durF }) => {
   );
 };
 
+
+const Cross: React.FC<{ t: React.ReactNode; delay: number }> = ({ t, delay }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = pop(frame, fps, delay, 12);
+  return (
+    <div style={{ display: "flex", alignItems: "center", gap: 26, opacity: p, transform: `translateX(${(1 - p) * 60}px)` }}>
+      <div style={{ flex: "0 0 76px", height: 76, borderRadius: "50%", background: RED, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 40, fontWeight: 800 }}>✕</div>
+      <div style={{ fontSize: 50, fontWeight: 700, color: INK }}>{t}</div>
+    </div>
+  );
+};
+
+// إزايز عامة من غير براند: بتتهز وتبهت (التجارب الكتير)
+const BOTTLE_COLORS = ["#D9C9D1", "#C7D9D6", "#E6D6C3", "#D2D2E6", "#E3C9C9", "#CFE0C8"];
+const Clutter: React.FC<{ n: number; top: number; fadeFrom?: number; durF: number }> = ({ n, top, fadeFrom, durF }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const width = 1080 - SAFE.left - SAFE.right;
+  return (
+    <div style={{ position: "absolute", top, left: SAFE.left, width, height: 330 }}>
+      {Array.from({ length: n }).map((_, i) => {
+        const p = pop(frame, fps, 2 + i * 3, 11);
+        const out = fadeFrom === undefined ? 1 : interpolate(frame, [fadeFrom + i * Math.floor(durF * 0.08), fadeFrom + i * Math.floor(durF * 0.08) + 8], [1, 0.18], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+        const h = 210 + ((i * 53) % 100);
+        const w = 92 + ((i * 37) % 40);
+        const rot = Math.sin(frame / 6 + i) * 4 + (i % 2 ? 6 : -5);
+        const x = (width / n) * i + (width / n - w) / 2;
+        return (
+          <div key={i} style={{ position: "absolute", left: x, bottom: 0, width: w, height: h, opacity: p * out, transform: `rotate(${rot}deg) scale(${0.6 + 0.4 * p})`, transformOrigin: "50% 100%" }}>
+            <div style={{ width: w * 0.42, height: 46, margin: "0 auto", background: "#8E7F86", borderRadius: "10px 10px 4px 4px" }} />
+            <div style={{ width: "100%", height: h - 46, background: BOTTLE_COLORS[i % BOTTLE_COLORS.length], borderRadius: 22, border: `3px solid rgba(45,45,45,0.08)` }} />
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+const Tag: React.FC<{ t: string; c: string; top?: number }> = ({ t, c, top = SAFE.top + 10 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = pop(frame, fps, 0, 11);
+  return (
+    <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ background: c, color: "#fff", fontSize: 46, fontWeight: 800, padding: "10px 44px", borderRadius: 999, direction: "rtl", transform: `scale(${p})` }}>{t}</div>
+    </div>
+  );
+};
+
+const PainScene: React.FC<SceneProps> = ({ durF }) => {
+  const step = Math.floor((durF * 0.6) / 3);
+  return (
+    <AbsoluteFill>
+      <Title top={SAFE.top + 30}>والنتيجة<span style={{ color: RED }}>؟</span></Title>
+      <Clutter n={5} top={420} fadeFrom={Math.floor(durF * 0.25)} durF={durF} />
+      <div style={{ position: "absolute", top: 860, right: SAFE.right - 30, left: SAFE.left + 20, display: "flex", flexDirection: "column", gap: 44, direction: "rtl" }}>
+        <Cross t="فلوس بتروح" delay={Math.floor(durF * 0.12)} />
+        <Cross t="روتين بيتغيّر كل شهر" delay={Math.floor(durF * 0.12) + step} />
+        <Cross t="أصلي ولا تقليد؟" delay={Math.floor(durF * 0.12) + 2 * step} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const BeforeScene: React.FC<SceneProps> = ({ durF }) => {
+  const step = Math.floor((durF * 0.5) / 2);
+  return (
+    <AbsoluteFill>
+      <Tag t="قبل" c="#8E7F86" />
+      <Title top={SAFE.top + 130} size={76}>كل شهر <span style={{ color: RED }}>منتج جديد</span></Title>
+      <Clutter n={6} top={500} durF={durF} />
+      <div style={{ position: "absolute", top: 940, right: SAFE.right - 30, left: SAFE.left + 20, display: "flex", flexDirection: "column", gap: 44, direction: "rtl" }}>
+        <Cross t="فلوس بتروح" delay={Math.floor(durF * 0.25)} />
+        <Cross t="روتين عمره ما ثبت" delay={Math.floor(durF * 0.25) + step} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const AfterScene: React.FC<SceneProps> = ({ durF }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const shelf = pop(frame, fps, 4, 14);
+  return (
+    <AbsoluteFill>
+      <Tag t="بعد" c={TEAL} />
+      <Title top={SAFE.top + 130} size={76}>خطوة <span style={{ color: TEAL }}>واحدة</span> كل ليلة</Title>
+      <Product h={620} y={470} dur={durF} delay={4} zoomFrom={1} zoomTo={1.05} />
+      <div style={{ position: "absolute", top: 1000, left: 240, right: 240, height: 14, borderRadius: 7, background: LINE, transform: `scaleX(${shelf})` }} />
+      <div style={{ position: "absolute", top: 1070, right: SAFE.right - 30, left: SAFE.left + 20, display: "flex", justifyContent: "center", direction: "rtl" }}>
+        <Check t="ومتطمنة إنه أصلي" delay={Math.floor(durF * 0.45)} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const SCENES: Record<string, React.FC<SceneProps>> = {
   hook: HookScene, intro: IntroScene, ingredients: IngredientsScene, howto: HowtoScene,
   consistency: ConsistencyScene, trust: TrustScene, cta: CtaScene,
+  pain: PainScene, before: BeforeScene, after: AfterScene,
 };
 
 // ---------- الترجمة المتزامنة (كل الجمل ما عدا الهوك والـ CTA) ----------
@@ -332,6 +445,9 @@ const SFX: Record<string, string> = {
   howto: "audio/sfx/swoosh-quick.mp3",
   consistency: "audio/sfx/swoosh-quick.mp3",
   trust: "audio/sfx/swoosh-quick.mp3",
+  pain: "audio/sfx/swoosh-quick.mp3",
+  before: "audio/sfx/swoosh-quick.mp3",
+  after: "audio/sfx/shimmer-sparkle-sweep.mp3",
   cta: "audio/kit/uplifting-success-stinger.mp3",
 };
 

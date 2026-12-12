@@ -1654,5 +1654,3275 @@
     ]
    }
   ]
+ },
+ "P1": {
+  "audio": "vo/vo-p1.mp3",
+  "durationMs": 34360,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "لو غيّرتي السيروم كذا مرة ومحسّيتيش بفرق.. استنّي ثانية.",
+    "startMs": 10,
+    "endMs": 3970,
+    "pages": [
+     {
+      "startMs": 10,
+      "endMs": 1588,
+      "words": [
+       {
+        "text": "لو",
+        "startMs": 10,
+        "endMs": 185
+       },
+       {
+        "text": "غيّرتي",
+        "startMs": 185,
+        "endMs": 711
+       },
+       {
+        "text": "السيروم",
+        "startMs": 711,
+        "endMs": 1325
+       },
+       {
+        "text": "كذا",
+        "startMs": 1325,
+        "endMs": 1588
+       }
+      ]
+     },
+     {
+      "startMs": 1588,
+      "endMs": 2990,
+      "words": [
+       {
+        "text": "مرة",
+        "startMs": 1588,
+        "endMs": 1851
+       },
+       {
+        "text": "ومحسّيتيش",
+        "startMs": 1851,
+        "endMs": 2639
+       },
+       {
+        "text": "بفرق..",
+        "startMs": 2639,
+        "endMs": 2990
+       }
+      ]
+     },
+     {
+      "startMs": 3150,
+      "endMs": 3970,
+      "words": [
+       {
+        "text": "استنّي",
+        "startMs": 3150,
+        "endMs": 3597
+       },
+       {
+        "text": "ثانية.",
+        "startMs": 3597,
+        "endMs": 3970
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "pain",
+    "text": "والنتيجة؟ فلوس بتروح، وروتين بيتغيّر كل شهر، وكل مرة مش متأكدة المنتج أصلي ولا تقليد.",
+    "startMs": 4400,
+    "endMs": 11070,
+    "pages": [
+     {
+      "startMs": 4400,
+      "endMs": 5280,
+      "words": [
+       {
+        "text": "والنتيجة؟",
+        "startMs": 4400,
+        "endMs": 5280
+       }
+      ]
+     },
+     {
+      "startMs": 5410,
+      "endMs": 6092,
+      "words": [
+       {
+        "text": "فلوس",
+        "startMs": 5410,
+        "endMs": 5713
+       },
+       {
+        "text": "بتروح،",
+        "startMs": 5713,
+        "endMs": 6092
+       }
+      ]
+     },
+     {
+      "startMs": 6092,
+      "endMs": 7884,
+      "words": [
+       {
+        "text": "وروتين",
+        "startMs": 6092,
+        "endMs": 6690
+       },
+       {
+        "text": "بيتغيّر",
+        "startMs": 6690,
+        "endMs": 7387
+       },
+       {
+        "text": "كل",
+        "startMs": 7387,
+        "endMs": 7586
+       },
+       {
+        "text": "شهر،",
+        "startMs": 7586,
+        "endMs": 7884
+       }
+      ]
+     },
+     {
+      "startMs": 7884,
+      "endMs": 9278,
+      "words": [
+       {
+        "text": "وكل",
+        "startMs": 7884,
+        "endMs": 8183
+       },
+       {
+        "text": "مرة",
+        "startMs": 8183,
+        "endMs": 8482
+       },
+       {
+        "text": "مش",
+        "startMs": 8482,
+        "endMs": 8681
+       },
+       {
+        "text": "متأكدة",
+        "startMs": 8681,
+        "endMs": 9278
+       }
+      ]
+     },
+     {
+      "startMs": 9278,
+      "endMs": 11070,
+      "words": [
+       {
+        "text": "المنتج",
+        "startMs": 9278,
+        "endMs": 9875
+       },
+       {
+        "text": "أصلي",
+        "startMs": 9875,
+        "endMs": 10274
+       },
+       {
+        "text": "ولا",
+        "startMs": 10274,
+        "endMs": 10572
+       },
+       {
+        "text": "تقليد.",
+        "startMs": 10572,
+        "endMs": 11070
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "سيروم The Ordinary Multi-Peptide الأصلي.. تركيبة ببتيدات ومكونات نباتية مركّزة، بتدعم كثافة ومظهر الشعر.",
+    "startMs": 11310,
+    "endMs": 19680,
+    "pages": [
+     {
+      "startMs": 11310,
+      "endMs": 14530,
+      "words": [
+       {
+        "text": "سيروم",
+        "startMs": 11310,
+        "endMs": 11847
+       },
+       {
+        "text": "The Ordinary Multi-Peptide",
+        "startMs": 11847,
+        "endMs": 13886
+       },
+       {
+        "text": "الأصلي..",
+        "startMs": 13886,
+        "endMs": 14530
+       }
+      ]
+     },
+     {
+      "startMs": 14630,
+      "endMs": 17074,
+      "words": [
+       {
+        "text": "تركيبة",
+        "startMs": 14630,
+        "endMs": 15194
+       },
+       {
+        "text": "ببتيدات",
+        "startMs": 15194,
+        "endMs": 15852
+       },
+       {
+        "text": "ومكونات",
+        "startMs": 15852,
+        "endMs": 16510
+       },
+       {
+        "text": "نباتية",
+        "startMs": 16510,
+        "endMs": 17074
+       }
+      ]
+     },
+     {
+      "startMs": 17074,
+      "endMs": 17639,
+      "words": [
+       {
+        "text": "مركّزة،",
+        "startMs": 17074,
+        "endMs": 17639
+       }
+      ]
+     },
+     {
+      "startMs": 17639,
+      "endMs": 19680,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 17639,
+        "endMs": 18149
+       },
+       {
+        "text": "كثافة",
+        "startMs": 18149,
+        "endMs": 18659
+       },
+       {
+        "text": "ومظهر",
+        "startMs": 18659,
+        "endMs": 19170
+       },
+       {
+        "text": "الشعر.",
+        "startMs": 19170,
+        "endMs": 19680
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة ناشفة قبل النوم، دلّكي دقيقة، ومن غير شطف.",
+    "startMs": 19950,
+    "endMs": 24100,
+    "pages": [
+     {
+      "startMs": 19950,
+      "endMs": 21117,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 19950,
+        "endMs": 20200
+       },
+       {
+        "text": "نقطة",
+        "startMs": 20200,
+        "endMs": 20533
+       },
+       {
+        "text": "على",
+        "startMs": 20533,
+        "endMs": 20783
+       },
+       {
+        "text": "فروة",
+        "startMs": 20783,
+        "endMs": 21117
+       }
+      ]
+     },
+     {
+      "startMs": 21117,
+      "endMs": 22200,
+      "words": [
+       {
+        "text": "ناشفة",
+        "startMs": 21117,
+        "endMs": 21533
+       },
+       {
+        "text": "قبل",
+        "startMs": 21533,
+        "endMs": 21783
+       },
+       {
+        "text": "النوم،",
+        "startMs": 21783,
+        "endMs": 22200
+       }
+      ]
+     },
+     {
+      "startMs": 22330,
+      "endMs": 23210,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 22330,
+        "endMs": 22770
+       },
+       {
+        "text": "دقيقة،",
+        "startMs": 22770,
+        "endMs": 23210
+       }
+      ]
+     },
+     {
+      "startMs": 23350,
+      "endMs": 24100,
+      "words": [
+       {
+        "text": "ومن",
+        "startMs": 23350,
+        "endMs": 23600
+       },
+       {
+        "text": "غير",
+        "startMs": 23600,
+        "endMs": 23850
+       },
+       {
+        "text": "شطف.",
+        "startMs": 23850,
+        "endMs": 24100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "consistency",
+    "text": "والسر مش في كمية المنتج.. السر إنك تستمري كل يوم.",
+    "startMs": 24310,
+    "endMs": 28420,
+    "pages": [
+     {
+      "startMs": 24310,
+      "endMs": 25692,
+      "words": [
+       {
+        "text": "والسر",
+        "startMs": 24310,
+        "endMs": 24842
+       },
+       {
+        "text": "مش",
+        "startMs": 24842,
+        "endMs": 25054
+       },
+       {
+        "text": "في",
+        "startMs": 25054,
+        "endMs": 25267
+       },
+       {
+        "text": "كمية",
+        "startMs": 25267,
+        "endMs": 25692
+       }
+      ]
+     },
+     {
+      "startMs": 25692,
+      "endMs": 26330,
+      "words": [
+       {
+        "text": "المنتج..",
+        "startMs": 25692,
+        "endMs": 26330
+       }
+      ]
+     },
+     {
+      "startMs": 26420,
+      "endMs": 28420,
+      "words": [
+       {
+        "text": "السر",
+        "startMs": 26420,
+        "endMs": 26864
+       },
+       {
+        "text": "إنك",
+        "startMs": 26864,
+        "endMs": 27198
+       },
+       {
+        "text": "تستمري",
+        "startMs": 27198,
+        "endMs": 27864
+       },
+       {
+        "text": "كل",
+        "startMs": 27864,
+        "endMs": 28087
+       },
+       {
+        "text": "يوم.",
+        "startMs": 28087,
+        "endMs": 28420
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه من Cozmo Station.. أصلي، والدفع عند الاستلام بعد ما تعايني. اللينك تحت.",
+    "startMs": 28590,
+    "endMs": 34010,
+    "pages": [
+     {
+      "startMs": 28590,
+      "endMs": 30230,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 28590,
+        "endMs": 29108
+       },
+       {
+        "text": "من",
+        "startMs": 29108,
+        "endMs": 29281
+       },
+       {
+        "text": "Cozmo Station..",
+        "startMs": 29281,
+        "endMs": 30230
+       }
+      ]
+     },
+     {
+      "startMs": 30460,
+      "endMs": 30668,
+      "words": [
+       {
+        "text": "أصلي،",
+        "startMs": 30460,
+        "endMs": 30668
+       }
+      ]
+     },
+     {
+      "startMs": 30668,
+      "endMs": 32369,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 30668,
+        "endMs": 31178
+       },
+       {
+        "text": "عند",
+        "startMs": 31178,
+        "endMs": 31433
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 31433,
+        "endMs": 32114
+       },
+       {
+        "text": "بعد",
+        "startMs": 32114,
+        "endMs": 32369
+       }
+      ]
+     },
+     {
+      "startMs": 32369,
+      "endMs": 33050,
+      "words": [
+       {
+        "text": "ما",
+        "startMs": 32369,
+        "endMs": 32539
+       },
+       {
+        "text": "تعايني.",
+        "startMs": 32539,
+        "endMs": 33050
+       }
+      ]
+     },
+     {
+      "startMs": 33220,
+      "endMs": 34010,
+      "words": [
+       {
+        "text": "اللينك",
+        "startMs": 33220,
+        "endMs": 33747
+       },
+       {
+        "text": "تحت.",
+        "startMs": 33747,
+        "endMs": 34010
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "P2": {
+  "audio": "vo/vo-p2.mp3",
+  "durationMs": 36240,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "أغلى غلطة في روتين الشعر؟ إنك تغيّري المنتج كل شهر.",
+    "startMs": 10,
+    "endMs": 4450,
+    "pages": [
+     {
+      "startMs": 10,
+      "endMs": 1698,
+      "words": [
+       {
+        "text": "أغلى",
+        "startMs": 10,
+        "endMs": 460
+       },
+       {
+        "text": "غلطة",
+        "startMs": 460,
+        "endMs": 910
+       },
+       {
+        "text": "في",
+        "startMs": 910,
+        "endMs": 1135
+       },
+       {
+        "text": "روتين",
+        "startMs": 1135,
+        "endMs": 1698
+       }
+      ]
+     },
+     {
+      "startMs": 1698,
+      "endMs": 2260,
+      "words": [
+       {
+        "text": "الشعر؟",
+        "startMs": 1698,
+        "endMs": 2260
+       }
+      ]
+     },
+     {
+      "startMs": 2340,
+      "endMs": 4450,
+      "words": [
+       {
+        "text": "إنك",
+        "startMs": 2340,
+        "endMs": 2656
+       },
+       {
+        "text": "تغيّري",
+        "startMs": 2656,
+        "endMs": 3290
+       },
+       {
+        "text": "المنتج",
+        "startMs": 3290,
+        "endMs": 3923
+       },
+       {
+        "text": "كل",
+        "startMs": 3923,
+        "endMs": 4134
+       },
+       {
+        "text": "شهر.",
+        "startMs": 4134,
+        "endMs": 4450
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "pain",
+    "text": "والنتيجة؟ فلوس بتروح، وروتين بيتغيّر كل شهر، وكل مرة مش متأكدة المنتج أصلي ولا تقليد.",
+    "startMs": 4510,
+    "endMs": 11970,
+    "pages": [
+     {
+      "startMs": 4510,
+      "endMs": 5430,
+      "words": [
+       {
+        "text": "والنتيجة؟",
+        "startMs": 4510,
+        "endMs": 5430
+       }
+      ]
+     },
+     {
+      "startMs": 5640,
+      "endMs": 6403,
+      "words": [
+       {
+        "text": "فلوس",
+        "startMs": 5640,
+        "endMs": 5979
+       },
+       {
+        "text": "بتروح،",
+        "startMs": 5979,
+        "endMs": 6403
+       }
+      ]
+     },
+     {
+      "startMs": 6403,
+      "endMs": 8407,
+      "words": [
+       {
+        "text": "وروتين",
+        "startMs": 6403,
+        "endMs": 7071
+       },
+       {
+        "text": "بيتغيّر",
+        "startMs": 7071,
+        "endMs": 7850
+       },
+       {
+        "text": "كل",
+        "startMs": 7850,
+        "endMs": 8073
+       },
+       {
+        "text": "شهر،",
+        "startMs": 8073,
+        "endMs": 8407
+       }
+      ]
+     },
+     {
+      "startMs": 8407,
+      "endMs": 9966,
+      "words": [
+       {
+        "text": "وكل",
+        "startMs": 8407,
+        "endMs": 8741
+       },
+       {
+        "text": "مرة",
+        "startMs": 8741,
+        "endMs": 9075
+       },
+       {
+        "text": "مش",
+        "startMs": 9075,
+        "endMs": 9298
+       },
+       {
+        "text": "متأكدة",
+        "startMs": 9298,
+        "endMs": 9966
+       }
+      ]
+     },
+     {
+      "startMs": 9966,
+      "endMs": 11970,
+      "words": [
+       {
+        "text": "المنتج",
+        "startMs": 9966,
+        "endMs": 10634
+       },
+       {
+        "text": "أصلي",
+        "startMs": 10634,
+        "endMs": 11079
+       },
+       {
+        "text": "ولا",
+        "startMs": 11079,
+        "endMs": 11413
+       },
+       {
+        "text": "تقليد.",
+        "startMs": 11413,
+        "endMs": 11970
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "سيروم The Ordinary Multi-Peptide الأصلي.. تركيبة ببتيدات ومكونات نباتية مركّزة، بتدعم كثافة ومظهر الشعر.",
+    "startMs": 12160,
+    "endMs": 21120,
+    "pages": [
+     {
+      "startMs": 12160,
+      "endMs": 15480,
+      "words": [
+       {
+        "text": "سيروم",
+        "startMs": 12160,
+        "endMs": 12713
+       },
+       {
+        "text": "The Ordinary Multi-Peptide",
+        "startMs": 12713,
+        "endMs": 14816
+       },
+       {
+        "text": "الأصلي..",
+        "startMs": 14816,
+        "endMs": 15480
+       }
+      ]
+     },
+     {
+      "startMs": 15580,
+      "endMs": 18306,
+      "words": [
+       {
+        "text": "تركيبة",
+        "startMs": 15580,
+        "endMs": 16209
+       },
+       {
+        "text": "ببتيدات",
+        "startMs": 16209,
+        "endMs": 16943
+       },
+       {
+        "text": "ومكونات",
+        "startMs": 16943,
+        "endMs": 17677
+       },
+       {
+        "text": "نباتية",
+        "startMs": 17677,
+        "endMs": 18306
+       }
+      ]
+     },
+     {
+      "startMs": 18306,
+      "endMs": 18935,
+      "words": [
+       {
+        "text": "مركّزة،",
+        "startMs": 18306,
+        "endMs": 18935
+       }
+      ]
+     },
+     {
+      "startMs": 18935,
+      "endMs": 21120,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 18935,
+        "endMs": 19481
+       },
+       {
+        "text": "كثافة",
+        "startMs": 19481,
+        "endMs": 20027
+       },
+       {
+        "text": "ومظهر",
+        "startMs": 20027,
+        "endMs": 20574
+       },
+       {
+        "text": "الشعر.",
+        "startMs": 20574,
+        "endMs": 21120
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة ناشفة قبل النوم، دلّكي دقيقة، ومن غير شطف.",
+    "startMs": 21240,
+    "endMs": 25500,
+    "pages": [
+     {
+      "startMs": 21240,
+      "endMs": 22537,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 21240,
+        "endMs": 21518
+       },
+       {
+        "text": "نقطة",
+        "startMs": 21518,
+        "endMs": 21888
+       },
+       {
+        "text": "على",
+        "startMs": 21888,
+        "endMs": 22166
+       },
+       {
+        "text": "فروة",
+        "startMs": 22166,
+        "endMs": 22537
+       }
+      ]
+     },
+     {
+      "startMs": 22537,
+      "endMs": 23740,
+      "words": [
+       {
+        "text": "ناشفة",
+        "startMs": 22537,
+        "endMs": 23000
+       },
+       {
+        "text": "قبل",
+        "startMs": 23000,
+        "endMs": 23277
+       },
+       {
+        "text": "النوم،",
+        "startMs": 23277,
+        "endMs": 23740
+       }
+      ]
+     },
+     {
+      "startMs": 23740,
+      "endMs": 24390,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 23740,
+        "endMs": 24065
+       },
+       {
+        "text": "دقيقة،",
+        "startMs": 24065,
+        "endMs": 24390
+       }
+      ]
+     },
+     {
+      "startMs": 24550,
+      "endMs": 25500,
+      "words": [
+       {
+        "text": "ومن",
+        "startMs": 24550,
+        "endMs": 24867
+       },
+       {
+        "text": "غير",
+        "startMs": 24867,
+        "endMs": 25183
+       },
+       {
+        "text": "شطف.",
+        "startMs": 25183,
+        "endMs": 25500
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "consistency",
+    "text": "والسر مش في كمية المنتج.. السر إنك تستمري كل يوم.",
+    "startMs": 25500,
+    "endMs": 30160,
+    "pages": [
+     {
+      "startMs": 25500,
+      "endMs": 27005,
+      "words": [
+       {
+        "text": "والسر",
+        "startMs": 25500,
+        "endMs": 26079
+       },
+       {
+        "text": "مش",
+        "startMs": 26079,
+        "endMs": 26311
+       },
+       {
+        "text": "في",
+        "startMs": 26311,
+        "endMs": 26542
+       },
+       {
+        "text": "كمية",
+        "startMs": 26542,
+        "endMs": 27005
+       }
+      ]
+     },
+     {
+      "startMs": 27005,
+      "endMs": 27700,
+      "words": [
+       {
+        "text": "المنتج..",
+        "startMs": 27005,
+        "endMs": 27700
+       }
+      ]
+     },
+     {
+      "startMs": 27780,
+      "endMs": 30160,
+      "words": [
+       {
+        "text": "السر",
+        "startMs": 27780,
+        "endMs": 28309
+       },
+       {
+        "text": "إنك",
+        "startMs": 28309,
+        "endMs": 28706
+       },
+       {
+        "text": "تستمري",
+        "startMs": 28706,
+        "endMs": 29499
+       },
+       {
+        "text": "كل",
+        "startMs": 29499,
+        "endMs": 29763
+       },
+       {
+        "text": "يوم.",
+        "startMs": 29763,
+        "endMs": 30160
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه من Cozmo Station.. أصلي، والدفع عند الاستلام بعد ما تعايني. اللينك تحت.",
+    "startMs": 30160,
+    "endMs": 35990,
+    "pages": [
+     {
+      "startMs": 30160,
+      "endMs": 31910,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 30160,
+        "endMs": 30713
+       },
+       {
+        "text": "من",
+        "startMs": 30713,
+        "endMs": 30897
+       },
+       {
+        "text": "Cozmo Station..",
+        "startMs": 30897,
+        "endMs": 31910
+       }
+      ]
+     },
+     {
+      "startMs": 32200,
+      "endMs": 32600,
+      "words": [
+       {
+        "text": "أصلي،",
+        "startMs": 32200,
+        "endMs": 32600
+       }
+      ]
+     },
+     {
+      "startMs": 32760,
+      "endMs": 34474,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 32760,
+        "endMs": 33274
+       },
+       {
+        "text": "عند",
+        "startMs": 33274,
+        "endMs": 33531
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 33531,
+        "endMs": 34217
+       },
+       {
+        "text": "بعد",
+        "startMs": 34217,
+        "endMs": 34474
+       }
+      ]
+     },
+     {
+      "startMs": 34474,
+      "endMs": 35160,
+      "words": [
+       {
+        "text": "ما",
+        "startMs": 34474,
+        "endMs": 34646
+       },
+       {
+        "text": "تعايني.",
+        "startMs": 34646,
+        "endMs": 35160
+       }
+      ]
+     },
+     {
+      "startMs": 35240,
+      "endMs": 35990,
+      "words": [
+       {
+        "text": "اللينك",
+        "startMs": 35240,
+        "endMs": 35740
+       },
+       {
+        "text": "تحت.",
+        "startMs": 35740,
+        "endMs": 35990
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "P3": {
+  "audio": "vo/vo-p3.mp3",
+  "durationMs": 37880,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "صرفتي قبل كده على سيروم وطلع مش أصلي؟",
+    "startMs": 260,
+    "endMs": 3270,
+    "pages": [
+     {
+      "startMs": 260,
+      "endMs": 1713,
+      "words": [
+       {
+        "text": "صرفتي",
+        "startMs": 260,
+        "endMs": 779
+       },
+       {
+        "text": "قبل",
+        "startMs": 779,
+        "endMs": 1090
+       },
+       {
+        "text": "كده",
+        "startMs": 1090,
+        "endMs": 1402
+       },
+       {
+        "text": "على",
+        "startMs": 1402,
+        "endMs": 1713
+       }
+      ]
+     },
+     {
+      "startMs": 1713,
+      "endMs": 3270,
+      "words": [
+       {
+        "text": "سيروم",
+        "startMs": 1713,
+        "endMs": 2232
+       },
+       {
+        "text": "وطلع",
+        "startMs": 2232,
+        "endMs": 2647
+       },
+       {
+        "text": "مش",
+        "startMs": 2647,
+        "endMs": 2855
+       },
+       {
+        "text": "أصلي؟",
+        "startMs": 2855,
+        "endMs": 3270
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "pain",
+    "text": "والنتيجة؟ فلوس بتروح، وروتين بيتغيّر كل شهر، وكل مرة مش متأكدة المنتج أصلي ولا تقليد.",
+    "startMs": 3650,
+    "endMs": 11990,
+    "pages": [
+     {
+      "startMs": 3650,
+      "endMs": 4646,
+      "words": [
+       {
+        "text": "والنتيجة؟",
+        "startMs": 3650,
+        "endMs": 4646
+       }
+      ]
+     },
+     {
+      "startMs": 4646,
+      "endMs": 5766,
+      "words": [
+       {
+        "text": "فلوس",
+        "startMs": 4646,
+        "endMs": 5144
+       },
+       {
+        "text": "بتروح،",
+        "startMs": 5144,
+        "endMs": 5766
+       }
+      ]
+     },
+     {
+      "startMs": 5766,
+      "endMs": 8007,
+      "words": [
+       {
+        "text": "وروتين",
+        "startMs": 5766,
+        "endMs": 6513
+       },
+       {
+        "text": "بيتغيّر",
+        "startMs": 6513,
+        "endMs": 7384
+       },
+       {
+        "text": "كل",
+        "startMs": 7384,
+        "endMs": 7633
+       },
+       {
+        "text": "شهر،",
+        "startMs": 7633,
+        "endMs": 8007
+       }
+      ]
+     },
+     {
+      "startMs": 8007,
+      "endMs": 9749,
+      "words": [
+       {
+        "text": "وكل",
+        "startMs": 8007,
+        "endMs": 8380
+       },
+       {
+        "text": "مرة",
+        "startMs": 8380,
+        "endMs": 8754
+       },
+       {
+        "text": "مش",
+        "startMs": 8754,
+        "endMs": 9003
+       },
+       {
+        "text": "متأكدة",
+        "startMs": 9003,
+        "endMs": 9749
+       }
+      ]
+     },
+     {
+      "startMs": 9749,
+      "endMs": 11990,
+      "words": [
+       {
+        "text": "المنتج",
+        "startMs": 9749,
+        "endMs": 10496
+       },
+       {
+        "text": "أصلي",
+        "startMs": 10496,
+        "endMs": 10994
+       },
+       {
+        "text": "ولا",
+        "startMs": 10994,
+        "endMs": 11368
+       },
+       {
+        "text": "تقليد.",
+        "startMs": 11368,
+        "endMs": 11990
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "سيروم The Ordinary Multi-Peptide الأصلي.. تركيبة ببتيدات ومكونات نباتية مركّزة، بتدعم كثافة ومظهر الشعر.",
+    "startMs": 12150,
+    "endMs": 21290,
+    "pages": [
+     {
+      "startMs": 12150,
+      "endMs": 15750,
+      "words": [
+       {
+        "text": "سيروم",
+        "startMs": 12150,
+        "endMs": 12750
+       },
+       {
+        "text": "The Ordinary Multi-Peptide",
+        "startMs": 12750,
+        "endMs": 15030
+       },
+       {
+        "text": "الأصلي..",
+        "startMs": 15030,
+        "endMs": 15750
+       }
+      ]
+     },
+     {
+      "startMs": 15830,
+      "endMs": 18455,
+      "words": [
+       {
+        "text": "تركيبة",
+        "startMs": 15830,
+        "endMs": 16436
+       },
+       {
+        "text": "ببتيدات",
+        "startMs": 16436,
+        "endMs": 17142
+       },
+       {
+        "text": "ومكونات",
+        "startMs": 17142,
+        "endMs": 17849
+       },
+       {
+        "text": "نباتية",
+        "startMs": 17849,
+        "endMs": 18455
+       }
+      ]
+     },
+     {
+      "startMs": 18455,
+      "endMs": 19061,
+      "words": [
+       {
+        "text": "مركّزة،",
+        "startMs": 18455,
+        "endMs": 19061
+       }
+      ]
+     },
+     {
+      "startMs": 19061,
+      "endMs": 21290,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 19061,
+        "endMs": 19618
+       },
+       {
+        "text": "كثافة",
+        "startMs": 19618,
+        "endMs": 20175
+       },
+       {
+        "text": "ومظهر",
+        "startMs": 20175,
+        "endMs": 20733
+       },
+       {
+        "text": "الشعر.",
+        "startMs": 20733,
+        "endMs": 21290
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة ناشفة قبل النوم، دلّكي دقيقة، ومن غير شطف.",
+    "startMs": 21490,
+    "endMs": 26150,
+    "pages": [
+     {
+      "startMs": 21490,
+      "endMs": 22908,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 21490,
+        "endMs": 21794
+       },
+       {
+        "text": "نقطة",
+        "startMs": 21794,
+        "endMs": 22199
+       },
+       {
+        "text": "على",
+        "startMs": 22199,
+        "endMs": 22503
+       },
+       {
+        "text": "فروة",
+        "startMs": 22503,
+        "endMs": 22908
+       }
+      ]
+     },
+     {
+      "startMs": 22908,
+      "endMs": 24225,
+      "words": [
+       {
+        "text": "ناشفة",
+        "startMs": 22908,
+        "endMs": 23415
+       },
+       {
+        "text": "قبل",
+        "startMs": 23415,
+        "endMs": 23719
+       },
+       {
+        "text": "النوم،",
+        "startMs": 23719,
+        "endMs": 24225
+       }
+      ]
+     },
+     {
+      "startMs": 24225,
+      "endMs": 25238,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 24225,
+        "endMs": 24732
+       },
+       {
+        "text": "دقيقة،",
+        "startMs": 24732,
+        "endMs": 25238
+       }
+      ]
+     },
+     {
+      "startMs": 25238,
+      "endMs": 26150,
+      "words": [
+       {
+        "text": "ومن",
+        "startMs": 25238,
+        "endMs": 25542
+       },
+       {
+        "text": "غير",
+        "startMs": 25542,
+        "endMs": 25846
+       },
+       {
+        "text": "شطف.",
+        "startMs": 25846,
+        "endMs": 26150
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "consistency",
+    "text": "والسر مش في كمية المنتج.. السر إنك تستمري كل يوم.",
+    "startMs": 26300,
+    "endMs": 31100,
+    "pages": [
+     {
+      "startMs": 26300,
+      "endMs": 28038,
+      "words": [
+       {
+        "text": "والسر",
+        "startMs": 26300,
+        "endMs": 26968
+       },
+       {
+        "text": "مش",
+        "startMs": 26968,
+        "endMs": 27236
+       },
+       {
+        "text": "في",
+        "startMs": 27236,
+        "endMs": 27503
+       },
+       {
+        "text": "كمية",
+        "startMs": 27503,
+        "endMs": 28038
+       }
+      ]
+     },
+     {
+      "startMs": 28038,
+      "endMs": 28840,
+      "words": [
+       {
+        "text": "المنتج..",
+        "startMs": 28038,
+        "endMs": 28840
+       }
+      ]
+     },
+     {
+      "startMs": 28930,
+      "endMs": 31100,
+      "words": [
+       {
+        "text": "السر",
+        "startMs": 28930,
+        "endMs": 29412
+       },
+       {
+        "text": "إنك",
+        "startMs": 29412,
+        "endMs": 29774
+       },
+       {
+        "text": "تستمري",
+        "startMs": 29774,
+        "endMs": 30497
+       },
+       {
+        "text": "كل",
+        "startMs": 30497,
+        "endMs": 30738
+       },
+       {
+        "text": "يوم.",
+        "startMs": 30738,
+        "endMs": 31100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه من Cozmo Station.. أصلي، والدفع عند الاستلام بعد ما تعايني. اللينك تحت.",
+    "startMs": 31100,
+    "endMs": 37560,
+    "pages": [
+     {
+      "startMs": 31100,
+      "endMs": 33490,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 31100,
+        "endMs": 31855
+       },
+       {
+        "text": "من",
+        "startMs": 31855,
+        "endMs": 32106
+       },
+       {
+        "text": "Cozmo Station..",
+        "startMs": 32106,
+        "endMs": 33490
+       }
+      ]
+     },
+     {
+      "startMs": 33590,
+      "endMs": 33576,
+      "words": [
+       {
+        "text": "أصلي،",
+        "startMs": 33590,
+        "endMs": 33576
+       }
+      ]
+     },
+     {
+      "startMs": 33576,
+      "endMs": 35730,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 33576,
+        "endMs": 34222
+       },
+       {
+        "text": "عند",
+        "startMs": 34222,
+        "endMs": 34545
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 34545,
+        "endMs": 35407
+       },
+       {
+        "text": "بعد",
+        "startMs": 35407,
+        "endMs": 35730
+       }
+      ]
+     },
+     {
+      "startMs": 35730,
+      "endMs": 36591,
+      "words": [
+       {
+        "text": "ما",
+        "startMs": 35730,
+        "endMs": 35945
+       },
+       {
+        "text": "تعايني.",
+        "startMs": 35945,
+        "endMs": 36591
+       }
+      ]
+     },
+     {
+      "startMs": 36591,
+      "endMs": 37560,
+      "words": [
+       {
+        "text": "اللينك",
+        "startMs": 36591,
+        "endMs": 37237
+       },
+       {
+        "text": "تحت.",
+        "startMs": 37237,
+        "endMs": 37560
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "B1": {
+  "audio": "vo/vo-b1.mp3",
+  "durationMs": 34640,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "كان روتين شعرك كله تجارب.. ودلوقتي بقى خطوة واحدة.",
+    "startMs": 390,
+    "endMs": 4440,
+    "pages": [
+     {
+      "startMs": 390,
+      "endMs": 1948,
+      "words": [
+       {
+        "text": "كان",
+        "startMs": 390,
+        "endMs": 702
+       },
+       {
+        "text": "روتين",
+        "startMs": 702,
+        "endMs": 1221
+       },
+       {
+        "text": "شعرك",
+        "startMs": 1221,
+        "endMs": 1636
+       },
+       {
+        "text": "كله",
+        "startMs": 1636,
+        "endMs": 1948
+       }
+      ]
+     },
+     {
+      "startMs": 1948,
+      "endMs": 2467,
+      "words": [
+       {
+        "text": "تجارب..",
+        "startMs": 1948,
+        "endMs": 2467
+       }
+      ]
+     },
+     {
+      "startMs": 2467,
+      "endMs": 4440,
+      "words": [
+       {
+        "text": "ودلوقتي",
+        "startMs": 2467,
+        "endMs": 3194
+       },
+       {
+        "text": "بقى",
+        "startMs": 3194,
+        "endMs": 3505
+       },
+       {
+        "text": "خطوة",
+        "startMs": 3505,
+        "endMs": 3921
+       },
+       {
+        "text": "واحدة.",
+        "startMs": 3921,
+        "endMs": 4440
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "before",
+    "text": "زمان؟ كل شهر منتج جديد، وفلوس بتروح، وروتين عمره ما ثبت.",
+    "startMs": 4500,
+    "endMs": 9870,
+    "pages": [
+     {
+      "startMs": 4500,
+      "endMs": 5430,
+      "words": [
+       {
+        "text": "زمان؟",
+        "startMs": 4500,
+        "endMs": 5430
+       }
+      ]
+     },
+     {
+      "startMs": 5530,
+      "endMs": 6674,
+      "words": [
+       {
+        "text": "كل",
+        "startMs": 5530,
+        "endMs": 5706
+       },
+       {
+        "text": "شهر",
+        "startMs": 5706,
+        "endMs": 5970
+       },
+       {
+        "text": "منتج",
+        "startMs": 5970,
+        "endMs": 6322
+       },
+       {
+        "text": "جديد،",
+        "startMs": 6322,
+        "endMs": 6674
+       }
+      ]
+     },
+     {
+      "startMs": 6674,
+      "endMs": 7952,
+      "words": [
+       {
+        "text": "وفلوس",
+        "startMs": 6674,
+        "endMs": 7313
+       },
+       {
+        "text": "بتروح،",
+        "startMs": 7313,
+        "endMs": 7952
+       }
+      ]
+     },
+     {
+      "startMs": 7952,
+      "endMs": 9870,
+      "words": [
+       {
+        "text": "وروتين",
+        "startMs": 7952,
+        "endMs": 8719
+       },
+       {
+        "text": "عمره",
+        "startMs": 8719,
+        "endMs": 9231
+       },
+       {
+        "text": "ما",
+        "startMs": 9231,
+        "endMs": 9486
+       },
+       {
+        "text": "ثبت.",
+        "startMs": 9486,
+        "endMs": 9870
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "after",
+    "text": "دلوقتي؟ خطوة واحدة كل ليلة، وإنتي متطمنة إن المنتج أصلي.",
+    "startMs": 10120,
+    "endMs": 15140,
+    "pages": [
+     {
+      "startMs": 10120,
+      "endMs": 10805,
+      "words": [
+       {
+        "text": "دلوقتي؟",
+        "startMs": 10120,
+        "endMs": 10805
+       }
+      ]
+     },
+     {
+      "startMs": 10805,
+      "endMs": 12020,
+      "words": [
+       {
+        "text": "خطوة",
+        "startMs": 10805,
+        "endMs": 11129
+       },
+       {
+        "text": "واحدة",
+        "startMs": 11129,
+        "endMs": 11534
+       },
+       {
+        "text": "كل",
+        "startMs": 11534,
+        "endMs": 11696
+       },
+       {
+        "text": "ليلة،",
+        "startMs": 11696,
+        "endMs": 12020
+       }
+      ]
+     },
+     {
+      "startMs": 12100,
+      "endMs": 15140,
+      "words": [
+       {
+        "text": "وإنتي",
+        "startMs": 12100,
+        "endMs": 12761
+       },
+       {
+        "text": "متطمنة",
+        "startMs": 12761,
+        "endMs": 13554
+       },
+       {
+        "text": "إن",
+        "startMs": 13554,
+        "endMs": 13818
+       },
+       {
+        "text": "المنتج",
+        "startMs": 13818,
+        "endMs": 14611
+       },
+       {
+        "text": "أصلي.",
+        "startMs": 14611,
+        "endMs": 15140
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "والفرق؟ سيروم The Ordinary Multi-Peptide.. ببتيدات ومكونات نباتية مركّزة، بتدعم كثافة ومظهر الشعر مع الاستمرار.",
+    "startMs": 15470,
+    "endMs": 24100,
+    "pages": [
+     {
+      "startMs": 15470,
+      "endMs": 16065,
+      "words": [
+       {
+        "text": "والفرق؟",
+        "startMs": 15470,
+        "endMs": 16065
+       }
+      ]
+     },
+     {
+      "startMs": 16065,
+      "endMs": 18446,
+      "words": [
+       {
+        "text": "سيروم",
+        "startMs": 16065,
+        "endMs": 16561
+       },
+       {
+        "text": "The Ordinary Multi-Peptide..",
+        "startMs": 16561,
+        "endMs": 18446
+       }
+      ]
+     },
+     {
+      "startMs": 18446,
+      "endMs": 20760,
+      "words": [
+       {
+        "text": "ببتيدات",
+        "startMs": 18446,
+        "endMs": 19069
+       },
+       {
+        "text": "ومكونات",
+        "startMs": 19069,
+        "endMs": 19692
+       },
+       {
+        "text": "نباتية",
+        "startMs": 19692,
+        "endMs": 20226
+       },
+       {
+        "text": "مركّزة،",
+        "startMs": 20226,
+        "endMs": 20760
+       }
+      ]
+     },
+     {
+      "startMs": 20840,
+      "endMs": 22943,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 20840,
+        "endMs": 21366
+       },
+       {
+        "text": "كثافة",
+        "startMs": 21366,
+        "endMs": 21892
+       },
+       {
+        "text": "ومظهر",
+        "startMs": 21892,
+        "endMs": 22417
+       },
+       {
+        "text": "الشعر",
+        "startMs": 22417,
+        "endMs": 22943
+       }
+      ]
+     },
+     {
+      "startMs": 22943,
+      "endMs": 24100,
+      "words": [
+       {
+        "text": "مع",
+        "startMs": 22943,
+        "endMs": 23154
+       },
+       {
+        "text": "الاستمرار.",
+        "startMs": 23154,
+        "endMs": 24100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة ناشفة قبل النوم، دلّكي دقيقة، ومن غير شطف.",
+    "startMs": 24230,
+    "endMs": 27480,
+    "pages": [
+     {
+      "startMs": 24230,
+      "endMs": 25219,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 24230,
+        "endMs": 24442
+       },
+       {
+        "text": "نقطة",
+        "startMs": 24442,
+        "endMs": 24725
+       },
+       {
+        "text": "على",
+        "startMs": 24725,
+        "endMs": 24937
+       },
+       {
+        "text": "فروة",
+        "startMs": 24937,
+        "endMs": 25219
+       }
+      ]
+     },
+     {
+      "startMs": 25219,
+      "endMs": 26138,
+      "words": [
+       {
+        "text": "ناشفة",
+        "startMs": 25219,
+        "endMs": 25572
+       },
+       {
+        "text": "قبل",
+        "startMs": 25572,
+        "endMs": 25784
+       },
+       {
+        "text": "النوم،",
+        "startMs": 25784,
+        "endMs": 26138
+       }
+      ]
+     },
+     {
+      "startMs": 26138,
+      "endMs": 26844,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 26138,
+        "endMs": 26491
+       },
+       {
+        "text": "دقيقة،",
+        "startMs": 26491,
+        "endMs": 26844
+       }
+      ]
+     },
+     {
+      "startMs": 26844,
+      "endMs": 27480,
+      "words": [
+       {
+        "text": "ومن",
+        "startMs": 26844,
+        "endMs": 27056
+       },
+       {
+        "text": "غير",
+        "startMs": 27056,
+        "endMs": 27268
+       },
+       {
+        "text": "شطف.",
+        "startMs": 27268,
+        "endMs": 27480
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه من Cozmo Station.. أصلي، والدفع عند الاستلام بعد ما تعايني. اللينك تحت.",
+    "startMs": 27640,
+    "endMs": 34310,
+    "pages": [
+     {
+      "startMs": 27640,
+      "endMs": 29752,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 27640,
+        "endMs": 28307
+       },
+       {
+        "text": "من",
+        "startMs": 28307,
+        "endMs": 28529
+       },
+       {
+        "text": "Cozmo Station..",
+        "startMs": 28529,
+        "endMs": 29752
+       }
+      ]
+     },
+     {
+      "startMs": 29752,
+      "endMs": 30540,
+      "words": [
+       {
+        "text": "أصلي،",
+        "startMs": 29752,
+        "endMs": 30540
+       }
+      ]
+     },
+     {
+      "startMs": 30620,
+      "endMs": 32591,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 30620,
+        "endMs": 31211
+       },
+       {
+        "text": "عند",
+        "startMs": 31211,
+        "endMs": 31507
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 31507,
+        "endMs": 32296
+       },
+       {
+        "text": "بعد",
+        "startMs": 32296,
+        "endMs": 32591
+       }
+      ]
+     },
+     {
+      "startMs": 32591,
+      "endMs": 33380,
+      "words": [
+       {
+        "text": "ما",
+        "startMs": 32591,
+        "endMs": 32789
+       },
+       {
+        "text": "تعايني.",
+        "startMs": 32789,
+        "endMs": 33380
+       }
+      ]
+     },
+     {
+      "startMs": 33600,
+      "endMs": 34310,
+      "words": [
+       {
+        "text": "اللينك",
+        "startMs": 33600,
+        "endMs": 34073
+       },
+       {
+        "text": "تحت.",
+        "startMs": 34073,
+        "endMs": 34310
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "B2": {
+  "audio": "vo/vo-b2.mp3",
+  "durationMs": 35960,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "زمان: درج مليان منتجات شعر.. دلوقتي: إزازة واحدة.",
+    "startMs": 260,
+    "endMs": 4020,
+    "pages": [
+     {
+      "startMs": 260,
+      "endMs": 860,
+      "words": [
+       {
+        "text": "زمان:",
+        "startMs": 260,
+        "endMs": 860
+       }
+      ]
+     },
+     {
+      "startMs": 1120,
+      "endMs": 2394,
+      "words": [
+       {
+        "text": "درج",
+        "startMs": 1120,
+        "endMs": 1345
+       },
+       {
+        "text": "مليان",
+        "startMs": 1345,
+        "endMs": 1720
+       },
+       {
+        "text": "منتجات",
+        "startMs": 1720,
+        "endMs": 2169
+       },
+       {
+        "text": "شعر..",
+        "startMs": 2169,
+        "endMs": 2394
+       }
+      ]
+     },
+     {
+      "startMs": 2394,
+      "endMs": 3004,
+      "words": [
+       {
+        "text": "دلوقتي:",
+        "startMs": 2394,
+        "endMs": 3004
+       }
+      ]
+     },
+     {
+      "startMs": 3004,
+      "endMs": 4020,
+      "words": [
+       {
+        "text": "إزازة",
+        "startMs": 3004,
+        "endMs": 3512
+       },
+       {
+        "text": "واحدة.",
+        "startMs": 3512,
+        "endMs": 4020
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "before",
+    "text": "زمان؟ كل شهر منتج جديد، وفلوس بتروح، وروتين عمره ما ثبت.",
+    "startMs": 4250,
+    "endMs": 10450,
+    "pages": [
+     {
+      "startMs": 4250,
+      "endMs": 5110,
+      "words": [
+       {
+        "text": "زمان؟",
+        "startMs": 4250,
+        "endMs": 5110
+       }
+      ]
+     },
+     {
+      "startMs": 5230,
+      "endMs": 6210,
+      "words": [
+       {
+        "text": "كل",
+        "startMs": 5230,
+        "endMs": 5381
+       },
+       {
+        "text": "شهر",
+        "startMs": 5381,
+        "endMs": 5607
+       },
+       {
+        "text": "منتج",
+        "startMs": 5607,
+        "endMs": 5908
+       },
+       {
+        "text": "جديد،",
+        "startMs": 5908,
+        "endMs": 6210
+       }
+      ]
+     },
+     {
+      "startMs": 6350,
+      "endMs": 8236,
+      "words": [
+       {
+        "text": "وفلوس",
+        "startMs": 6350,
+        "endMs": 7293
+       },
+       {
+        "text": "بتروح،",
+        "startMs": 7293,
+        "endMs": 8236
+       }
+      ]
+     },
+     {
+      "startMs": 8236,
+      "endMs": 10450,
+      "words": [
+       {
+        "text": "وروتين",
+        "startMs": 8236,
+        "endMs": 9121
+       },
+       {
+        "text": "عمره",
+        "startMs": 9121,
+        "endMs": 9712
+       },
+       {
+        "text": "ما",
+        "startMs": 9712,
+        "endMs": 10007
+       },
+       {
+        "text": "ثبت.",
+        "startMs": 10007,
+        "endMs": 10450
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "after",
+    "text": "دلوقتي؟ خطوة واحدة كل ليلة، وإنتي متطمنة إن المنتج أصلي.",
+    "startMs": 10540,
+    "endMs": 15580,
+    "pages": [
+     {
+      "startMs": 10540,
+      "endMs": 11227,
+      "words": [
+       {
+        "text": "دلوقتي؟",
+        "startMs": 10540,
+        "endMs": 11227
+       }
+      ]
+     },
+     {
+      "startMs": 11227,
+      "endMs": 13130,
+      "words": [
+       {
+        "text": "خطوة",
+        "startMs": 11227,
+        "endMs": 11735
+       },
+       {
+        "text": "واحدة",
+        "startMs": 11735,
+        "endMs": 12369
+       },
+       {
+        "text": "كل",
+        "startMs": 12369,
+        "endMs": 12623
+       },
+       {
+        "text": "ليلة،",
+        "startMs": 12623,
+        "endMs": 13130
+       }
+      ]
+     },
+     {
+      "startMs": 13320,
+      "endMs": 15580,
+      "words": [
+       {
+        "text": "وإنتي",
+        "startMs": 13320,
+        "endMs": 13811
+       },
+       {
+        "text": "متطمنة",
+        "startMs": 13811,
+        "endMs": 14401
+       },
+       {
+        "text": "إن",
+        "startMs": 14401,
+        "endMs": 14597
+       },
+       {
+        "text": "المنتج",
+        "startMs": 14597,
+        "endMs": 15187
+       },
+       {
+        "text": "أصلي.",
+        "startMs": 15187,
+        "endMs": 15580
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "والفرق؟ سيروم The Ordinary Multi-Peptide.. ببتيدات ومكونات نباتية مركّزة، بتدعم كثافة ومظهر الشعر مع الاستمرار.",
+    "startMs": 15730,
+    "endMs": 25010,
+    "pages": [
+     {
+      "startMs": 15730,
+      "endMs": 16370,
+      "words": [
+       {
+        "text": "والفرق؟",
+        "startMs": 15730,
+        "endMs": 16370
+       }
+      ]
+     },
+     {
+      "startMs": 16370,
+      "endMs": 18930,
+      "words": [
+       {
+        "text": "سيروم",
+        "startMs": 16370,
+        "endMs": 16903
+       },
+       {
+        "text": "The Ordinary Multi-Peptide..",
+        "startMs": 16903,
+        "endMs": 18930
+       }
+      ]
+     },
+     {
+      "startMs": 18930,
+      "endMs": 21703,
+      "words": [
+       {
+        "text": "ببتيدات",
+        "startMs": 18930,
+        "endMs": 19677
+       },
+       {
+        "text": "ومكونات",
+        "startMs": 19677,
+        "endMs": 20423
+       },
+       {
+        "text": "نباتية",
+        "startMs": 20423,
+        "endMs": 21063
+       },
+       {
+        "text": "مركّزة،",
+        "startMs": 21063,
+        "endMs": 21703
+       }
+      ]
+     },
+     {
+      "startMs": 21703,
+      "endMs": 23837,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 21703,
+        "endMs": 22237
+       },
+       {
+        "text": "كثافة",
+        "startMs": 22237,
+        "endMs": 22770
+       },
+       {
+        "text": "ومظهر",
+        "startMs": 22770,
+        "endMs": 23303
+       },
+       {
+        "text": "الشعر",
+        "startMs": 23303,
+        "endMs": 23837
+       }
+      ]
+     },
+     {
+      "startMs": 23837,
+      "endMs": 25010,
+      "words": [
+       {
+        "text": "مع",
+        "startMs": 23837,
+        "endMs": 24050
+       },
+       {
+        "text": "الاستمرار.",
+        "startMs": 24050,
+        "endMs": 25010
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة ناشفة قبل النوم، دلّكي دقيقة، ومن غير شطف.",
+    "startMs": 25170,
+    "endMs": 28340,
+    "pages": [
+     {
+      "startMs": 25170,
+      "endMs": 26135,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 25170,
+        "endMs": 25377
+       },
+       {
+        "text": "نقطة",
+        "startMs": 25377,
+        "endMs": 25652
+       },
+       {
+        "text": "على",
+        "startMs": 25652,
+        "endMs": 25859
+       },
+       {
+        "text": "فروة",
+        "startMs": 25859,
+        "endMs": 26135
+       }
+      ]
+     },
+     {
+      "startMs": 26135,
+      "endMs": 27031,
+      "words": [
+       {
+        "text": "ناشفة",
+        "startMs": 26135,
+        "endMs": 26479
+       },
+       {
+        "text": "قبل",
+        "startMs": 26479,
+        "endMs": 26686
+       },
+       {
+        "text": "النوم،",
+        "startMs": 26686,
+        "endMs": 27031
+       }
+      ]
+     },
+     {
+      "startMs": 27031,
+      "endMs": 27720,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 27031,
+        "endMs": 27375
+       },
+       {
+        "text": "دقيقة،",
+        "startMs": 27375,
+        "endMs": 27720
+       }
+      ]
+     },
+     {
+      "startMs": 27720,
+      "endMs": 28340,
+      "words": [
+       {
+        "text": "ومن",
+        "startMs": 27720,
+        "endMs": 27927
+       },
+       {
+        "text": "غير",
+        "startMs": 27927,
+        "endMs": 28133
+       },
+       {
+        "text": "شطف.",
+        "startMs": 28133,
+        "endMs": 28340
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه من Cozmo Station.. أصلي، والدفع عند الاستلام بعد ما تعايني. اللينك تحت.",
+    "startMs": 28500,
+    "endMs": 35710,
+    "pages": [
+     {
+      "startMs": 28500,
+      "endMs": 30783,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 28500,
+        "endMs": 29221
+       },
+       {
+        "text": "من",
+        "startMs": 29221,
+        "endMs": 29461
+       },
+       {
+        "text": "Cozmo Station..",
+        "startMs": 29461,
+        "endMs": 30783
+       }
+      ]
+     },
+     {
+      "startMs": 30783,
+      "endMs": 31590,
+      "words": [
+       {
+        "text": "أصلي،",
+        "startMs": 30783,
+        "endMs": 31590
+       }
+      ]
+     },
+     {
+      "startMs": 31680,
+      "endMs": 33844,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 31680,
+        "endMs": 32329
+       },
+       {
+        "text": "عند",
+        "startMs": 32329,
+        "endMs": 32654
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 32654,
+        "endMs": 33520
+       },
+       {
+        "text": "بعد",
+        "startMs": 33520,
+        "endMs": 33844
+       }
+      ]
+     },
+     {
+      "startMs": 33844,
+      "endMs": 34710,
+      "words": [
+       {
+        "text": "ما",
+        "startMs": 33844,
+        "endMs": 34061
+       },
+       {
+        "text": "تعايني.",
+        "startMs": 34061,
+        "endMs": 34710
+       }
+      ]
+     },
+     {
+      "startMs": 34790,
+      "endMs": 35710,
+      "words": [
+       {
+        "text": "اللينك",
+        "startMs": 34790,
+        "endMs": 35403
+       },
+       {
+        "text": "تحت.",
+        "startMs": 35403,
+        "endMs": 35710
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "B3": {
+  "audio": "vo/vo-b3.mp3",
+  "durationMs": 38640,
+  "sentences": [
+   {
+    "scene": "hook",
+    "text": "قبل: كل ليلة محتارة تحطي إيه على شعرك. بعد: دقيقة واحدة قبل النوم.",
+    "startMs": 270,
+    "endMs": 6930,
+    "pages": [
+     {
+      "startMs": 270,
+      "endMs": 860,
+      "words": [
+       {
+        "text": "قبل:",
+        "startMs": 270,
+        "endMs": 860
+       }
+      ]
+     },
+     {
+      "startMs": 950,
+      "endMs": 2636,
+      "words": [
+       {
+        "text": "كل",
+        "startMs": 950,
+        "endMs": 1161
+       },
+       {
+        "text": "ليلة",
+        "startMs": 1161,
+        "endMs": 1582
+       },
+       {
+        "text": "محتارة",
+        "startMs": 1582,
+        "endMs": 2215
+       },
+       {
+        "text": "تحطي",
+        "startMs": 2215,
+        "endMs": 2636
+       }
+      ]
+     },
+     {
+      "startMs": 2636,
+      "endMs": 3690,
+      "words": [
+       {
+        "text": "إيه",
+        "startMs": 2636,
+        "endMs": 2952
+       },
+       {
+        "text": "على",
+        "startMs": 2952,
+        "endMs": 3268
+       },
+       {
+        "text": "شعرك.",
+        "startMs": 3268,
+        "endMs": 3690
+       }
+      ]
+     },
+     {
+      "startMs": 4070,
+      "endMs": 4820,
+      "words": [
+       {
+        "text": "بعد:",
+        "startMs": 4070,
+        "endMs": 4820
+       }
+      ]
+     },
+     {
+      "startMs": 4930,
+      "endMs": 6930,
+      "words": [
+       {
+        "text": "دقيقة",
+        "startMs": 4930,
+        "endMs": 5486
+       },
+       {
+        "text": "واحدة",
+        "startMs": 5486,
+        "endMs": 6041
+       },
+       {
+        "text": "قبل",
+        "startMs": 6041,
+        "endMs": 6374
+       },
+       {
+        "text": "النوم.",
+        "startMs": 6374,
+        "endMs": 6930
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "before",
+    "text": "زمان؟ كل شهر منتج جديد، وفلوس بتروح، وروتين عمره ما ثبت.",
+    "startMs": 7060,
+    "endMs": 12510,
+    "pages": [
+     {
+      "startMs": 7060,
+      "endMs": 8060,
+      "words": [
+       {
+        "text": "زمان؟",
+        "startMs": 7060,
+        "endMs": 8060
+       }
+      ]
+     },
+     {
+      "startMs": 8190,
+      "endMs": 9266,
+      "words": [
+       {
+        "text": "كل",
+        "startMs": 8190,
+        "endMs": 8356
+       },
+       {
+        "text": "شهر",
+        "startMs": 8356,
+        "endMs": 8604
+       },
+       {
+        "text": "منتج",
+        "startMs": 8604,
+        "endMs": 8935
+       },
+       {
+        "text": "جديد،",
+        "startMs": 8935,
+        "endMs": 9266
+       }
+      ]
+     },
+     {
+      "startMs": 9266,
+      "endMs": 10564,
+      "words": [
+       {
+        "text": "وفلوس",
+        "startMs": 9266,
+        "endMs": 9915
+       },
+       {
+        "text": "بتروح،",
+        "startMs": 9915,
+        "endMs": 10564
+       }
+      ]
+     },
+     {
+      "startMs": 10564,
+      "endMs": 12510,
+      "words": [
+       {
+        "text": "وروتين",
+        "startMs": 10564,
+        "endMs": 11342
+       },
+       {
+        "text": "عمره",
+        "startMs": 11342,
+        "endMs": 11861
+       },
+       {
+        "text": "ما",
+        "startMs": 11861,
+        "endMs": 12121
+       },
+       {
+        "text": "ثبت.",
+        "startMs": 12121,
+        "endMs": 12510
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "after",
+    "text": "دلوقتي؟ خطوة واحدة كل ليلة، وإنتي متطمنة إن المنتج أصلي.",
+    "startMs": 12790,
+    "endMs": 17780,
+    "pages": [
+     {
+      "startMs": 12790,
+      "endMs": 13470,
+      "words": [
+       {
+        "text": "دلوقتي؟",
+        "startMs": 12790,
+        "endMs": 13470
+       }
+      ]
+     },
+     {
+      "startMs": 13470,
+      "endMs": 15172,
+      "words": [
+       {
+        "text": "خطوة",
+        "startMs": 13470,
+        "endMs": 13924
+       },
+       {
+        "text": "واحدة",
+        "startMs": 13924,
+        "endMs": 14491
+       },
+       {
+        "text": "كل",
+        "startMs": 14491,
+        "endMs": 14718
+       },
+       {
+        "text": "ليلة،",
+        "startMs": 14718,
+        "endMs": 15172
+       }
+      ]
+     },
+     {
+      "startMs": 15172,
+      "endMs": 17780,
+      "words": [
+       {
+        "text": "وإنتي",
+        "startMs": 15172,
+        "endMs": 15739
+       },
+       {
+        "text": "متطمنة",
+        "startMs": 15739,
+        "endMs": 16419
+       },
+       {
+        "text": "إن",
+        "startMs": 16419,
+        "endMs": 16646
+       },
+       {
+        "text": "المنتج",
+        "startMs": 16646,
+        "endMs": 17326
+       },
+       {
+        "text": "أصلي.",
+        "startMs": 17326,
+        "endMs": 17780
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "ingredients",
+    "text": "والفرق؟ سيروم The Ordinary Multi-Peptide.. ببتيدات ومكونات نباتية مركّزة، بتدعم كثافة ومظهر الشعر مع الاستمرار.",
+    "startMs": 18160,
+    "endMs": 27260,
+    "pages": [
+     {
+      "startMs": 18160,
+      "endMs": 18788,
+      "words": [
+       {
+        "text": "والفرق؟",
+        "startMs": 18160,
+        "endMs": 18788
+       }
+      ]
+     },
+     {
+      "startMs": 18788,
+      "endMs": 21298,
+      "words": [
+       {
+        "text": "سيروم",
+        "startMs": 18788,
+        "endMs": 19311
+       },
+       {
+        "text": "The Ordinary Multi-Peptide..",
+        "startMs": 19311,
+        "endMs": 21298
+       }
+      ]
+     },
+     {
+      "startMs": 21298,
+      "endMs": 24017,
+      "words": [
+       {
+        "text": "ببتيدات",
+        "startMs": 21298,
+        "endMs": 22030
+       },
+       {
+        "text": "ومكونات",
+        "startMs": 22030,
+        "endMs": 22762
+       },
+       {
+        "text": "نباتية",
+        "startMs": 22762,
+        "endMs": 23390
+       },
+       {
+        "text": "مركّزة،",
+        "startMs": 23390,
+        "endMs": 24017
+       }
+      ]
+     },
+     {
+      "startMs": 24017,
+      "endMs": 26109,
+      "words": [
+       {
+        "text": "بتدعم",
+        "startMs": 24017,
+        "endMs": 24540
+       },
+       {
+        "text": "كثافة",
+        "startMs": 24540,
+        "endMs": 25063
+       },
+       {
+        "text": "ومظهر",
+        "startMs": 25063,
+        "endMs": 25586
+       },
+       {
+        "text": "الشعر",
+        "startMs": 25586,
+        "endMs": 26109
+       }
+      ]
+     },
+     {
+      "startMs": 26109,
+      "endMs": 27260,
+      "words": [
+       {
+        "text": "مع",
+        "startMs": 26109,
+        "endMs": 26319
+       },
+       {
+        "text": "الاستمرار.",
+        "startMs": 26319,
+        "endMs": 27260
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "howto",
+    "text": "كام نقطة على فروة ناشفة قبل النوم، دلّكي دقيقة، ومن غير شطف.",
+    "startMs": 27440,
+    "endMs": 31000,
+    "pages": [
+     {
+      "startMs": 27440,
+      "endMs": 28726,
+      "words": [
+       {
+        "text": "كام",
+        "startMs": 27440,
+        "endMs": 27716
+       },
+       {
+        "text": "نقطة",
+        "startMs": 27716,
+        "endMs": 28083
+       },
+       {
+        "text": "على",
+        "startMs": 28083,
+        "endMs": 28359
+       },
+       {
+        "text": "فروة",
+        "startMs": 28359,
+        "endMs": 28726
+       }
+      ]
+     },
+     {
+      "startMs": 28726,
+      "endMs": 29920,
+      "words": [
+       {
+        "text": "ناشفة",
+        "startMs": 28726,
+        "endMs": 29185
+       },
+       {
+        "text": "قبل",
+        "startMs": 29185,
+        "endMs": 29461
+       },
+       {
+        "text": "النوم،",
+        "startMs": 29461,
+        "endMs": 29920
+       }
+      ]
+     },
+     {
+      "startMs": 30090,
+      "endMs": 30303,
+      "words": [
+       {
+        "text": "دلّكي",
+        "startMs": 30090,
+        "endMs": 30197
+       },
+       {
+        "text": "دقيقة،",
+        "startMs": 30197,
+        "endMs": 30303
+       }
+      ]
+     },
+     {
+      "startMs": 30303,
+      "endMs": 31000,
+      "words": [
+       {
+        "text": "ومن",
+        "startMs": 30303,
+        "endMs": 30536
+       },
+       {
+        "text": "غير",
+        "startMs": 30536,
+        "endMs": 30768
+       },
+       {
+        "text": "شطف.",
+        "startMs": 30768,
+        "endMs": 31000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "scene": "cta",
+    "text": "اطلبيه من Cozmo Station.. أصلي، والدفع عند الاستلام بعد ما تعايني. اللينك تحت.",
+    "startMs": 31100,
+    "endMs": 38420,
+    "pages": [
+     {
+      "startMs": 31100,
+      "endMs": 33418,
+      "words": [
+       {
+        "text": "اطلبيه",
+        "startMs": 31100,
+        "endMs": 31832
+       },
+       {
+        "text": "من",
+        "startMs": 31832,
+        "endMs": 32076
+       },
+       {
+        "text": "Cozmo Station..",
+        "startMs": 32076,
+        "endMs": 33418
+       }
+      ]
+     },
+     {
+      "startMs": 33418,
+      "endMs": 34090,
+      "words": [
+       {
+        "text": "أصلي،",
+        "startMs": 33418,
+        "endMs": 34090
+       }
+      ]
+     },
+     {
+      "startMs": 34380,
+      "endMs": 36537,
+      "words": [
+       {
+        "text": "والدفع",
+        "startMs": 34380,
+        "endMs": 35027
+       },
+       {
+        "text": "عند",
+        "startMs": 35027,
+        "endMs": 35351
+       },
+       {
+        "text": "الاستلام",
+        "startMs": 35351,
+        "endMs": 36214
+       },
+       {
+        "text": "بعد",
+        "startMs": 36214,
+        "endMs": 36537
+       }
+      ]
+     },
+     {
+      "startMs": 36537,
+      "endMs": 37400,
+      "words": [
+       {
+        "text": "ما",
+        "startMs": 36537,
+        "endMs": 36753
+       },
+       {
+        "text": "تعايني.",
+        "startMs": 36753,
+        "endMs": 37400
+       }
+      ]
+     },
+     {
+      "startMs": 37620,
+      "endMs": 38420,
+      "words": [
+       {
+        "text": "اللينك",
+        "startMs": 37620,
+        "endMs": 38153
+       },
+       {
+        "text": "تحت.",
+        "startMs": 38153,
+        "endMs": 38420
+       }
+      ]
+     }
+    ]
+   }
+  ]
  }
 }
