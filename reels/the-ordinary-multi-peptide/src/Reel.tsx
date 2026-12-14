@@ -19,7 +19,7 @@ import voData from "./voData.json";
 
 export const FPS = 30;
 const TAIL_MS = 700;
-export type Key = "A" | "B" | "C" | "P1" | "P2" | "P3" | "B1" | "B2" | "B3";
+export type Key = "A" | "B" | "C" | "C2" | "C3" | "P1" | "P2" | "P3" | "B1" | "B2" | "B3";
 type Word = { text: string; startMs: number; endMs: number };
 type Page = { startMs: number; endMs: number; words: Word[] };
 type Sentence = { scene: string; text: string; startMs: number; endMs: number; pages: Page[] };
@@ -49,7 +49,7 @@ const SAFE = { top: 220, bottom: 320, right: 150, left: 60 };
 
 const ms2f = (ms: number) => Math.round((ms / 1000) * FPS);
 const KEYWORDS = ["أسبوعين", "غلطة", "6", "تقنيات", "الأصلي", "تعاينيه", "الاستمرار", "أصلي", "المعاينة", "أكثف",
-  "بفرق", "أغلى", "تجارب", "خطوة", "واحدة", "إزازة", "دقيقة", "محتارة"];
+  "بفرق", "أغلى", "تجارب", "خطوة", "واحدة", "إزازة", "دقيقة", "محتارة", "تقليد", "عاينيه", "910"];
 const isKey = (t: string) => KEYWORDS.includes(t.replace(/[.،:؟]+$/, ""));
 const RED = "#C0392B";
 
@@ -144,6 +144,8 @@ const HOOK_BADGE: Record<Key, { t: string; c: string }> = {
   A: { t: "✕ غلطة شائعة", c: RED },
   B: { t: "6 تقنيات", c: TEAL },
   C: { t: "✓ أصلي + معاينة", c: TEAL },
+  C2: { t: "✓ عاينيه قبل ما تدفعي", c: TEAL },
+  C3: { t: "60 مل · 910 جنيه", c: PINK },
   P1: { t: "جرّبتي كتير؟", c: PINK },
   P2: { t: "✕ أغلى غلطة", c: RED },
   P3: { t: "أصلي ولا تقليد؟", c: RED },
